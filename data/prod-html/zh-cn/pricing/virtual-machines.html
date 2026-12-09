@@ -111999,6 +111999,7 @@
                                         </div>
                                     </li>
                                 </ul>
+
                                 <h3>
                                     常规
                                 </h3>
@@ -112319,6 +112320,7 @@
                                         </div>
                                     </li>
                                 </ul>
+
                                 <h3>
                                     Windows Server
                                 </h3>
@@ -112402,6 +112404,7 @@
                                         </div>
                                     </li>
                                 </ul>
+
                                 <h3>
                                     SQL Server
                                 </h3>
@@ -112479,24 +112482,121 @@
                                             </section>
                                         </div>
                                     </li>
-                                    <!-- <li>
-                                                                <i class="icon icon-plus"></i>
-                                                                <div>
-                                                                    <a id="vm-que-q1">如何确保在已停止虚拟机后不对其计费？</a>
-                                                                    <section>
-                                                                        <p>若要确保不计费，请从管理门户停止虚拟机。您还可以通过 Powershell 调用“PostShutdownAction”等于“StoppedDeallocated”的 ShutdownRoleOperation 来停止虚拟机。不过，如果从内部（例如，使用 Windows 中的电源选项)或通过 PowerShell 调用“PostShutdownAction”等于“Stopped”的 ShutdownRoleOperation 来关闭虚拟机，则将继续计费。</p>
-                                                            </section>
-                                    </div>
-                                                </li> -->
-                                    <!-- <li>
-                                        <i class="icon icon-plus"></i>
+                                </ul>
+
+                                <h3>
+                                    Azure虚拟机预留实例
+                                </h3>
+                                <ul>
+                                    <li>
+                                        <i class="icon icon-plus">
+                                        </i>
                                         <div>
-                                            <a id="vm-que-q3">如果我的虚拟机部署了不到一小时，将会向我收费多少？</a>
+                                            <a id="vm-que-q18">
+                                                什么是Azure虚拟机预留实例，它是如何工作的？
+                                            </a>
                                             <section>
-                                                <p>按虚拟机的部署时间长短对虚拟机计费。如果虚拟机的部署时间不到 1 小时，或者为多个小时加上 1 小时的一部分，将仅对该持续时间收费。Azure 不会将不到 1 小时的时间向上舍入为完整的 1 小时来进行计费 - 您只需为虚拟机处于“正在运行”状态的该持续时间段付费。</p>
+                                                <p>
+                                                    <a href="https://docs.azure.cn/en-us/virtual-machines/prepay-reserved-vm-instances"
+                                                        id="vm-rvi-page">
+                                                        Azure 虚拟机预留实例
+                                                    </a>
+                                                    是 Azure 的承诺优惠，您承诺在一定期限内使用 Azure 即可享受折扣。
+                                                    你选择虚拟机实例、区域和期限，Azure 会自动将折扣应用于符合预留范围和属性的虚拟机。
+                                                    无需向虚拟机分配预留即可享受折扣。预留实例购买仅涵盖虚拟机使用的计算部分。
+                                                </p>
                                             </section>
                                         </div>
-                                    </li> -->
+                                    </li>
+                                    <li>
+                                        <i class="icon icon-plus">
+                                        </i>
+                                        <div>
+                                            <a id="vm-que-q19">
+                                                Azure虚拟机预留实例是否保证容量？
+                                            </a>
+                                            <section>
+                                                <p>
+                                                    虽然 Azure 虚拟机预留实例提供优先化容量，但不保证你的虚拟机可以使用该容量。
+                                                    优先化容量针对区域中的 VM SKU，但不包括特定可用性集或 VM 规模集的容量。
+                                                    如果需要在不同区域部署或更改预留实例的大小或系列，可以将购买的预留实例兑换为其他预留实例。
+                                                    相反，
+                                                    <a href="https://docs.azure.cn/zh-cn/virtual-machines/capacity-reservation-overview" id="vm-capacity-page">
+                                                        按需产能预留
+                                                    </a>
+                                                    提供 SLA 支持的容量保证。
+                                                </p>
+                                            </section>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <i class="icon icon-plus">
+                                        </i>
+                                        <div>
+                                            <a id="vm-que-q20">
+                                                Azure计算节省计划与Azure虚拟机预留实例之间有什么区别？
+                                            </a>
+                                            <section>
+                                                <p>
+                                                    使用 Azure 
+                                                    <a href="https://docs.azure.cn/zh-cn/virtual-machines/prepay-reserved-vm-instances">
+                                                    虚拟机预留实例
+                                                    </a>
+                                                    ，可以选择实例系列、大小和区域，仅当满足所有这些要求时，才会应用节省计划。使用 
+                                                    <a href="https://docs.azure.cn/zh-cn/cost-management-billing/savings-plan/savings-plan-overview">
+                                                    Azure 计算节省计划
+                                                    </a>，只需承诺每小时金额。
+                                                </p>
+                                                <p>
+                                                    你可以同时使用 Azure 虚拟机预留实例和节省计划。
+                                                    <a href="https://docs.azure.cn/zh-cn/cost-management-billing/savings-plan/decide-between-savings-plan-reservation">
+                                                    了解详细信息。
+                                                    </a>    
+                                                </p>
+                                                <p>
+                                                    可以将最近购买的预留实例换购为节省计划。
+                                                    <a href="https://docs.azure.cn/zh-cn/cost-management-billing/savings-plan/reservation-trade-in">
+                                                    查看说明。
+                                                    </a>
+                                                </p>
+                                            </section>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <i class="icon icon-plus">
+                                        </i>
+                                        <div>
+                                            <a id="vm-que-q21">
+                                                是否可以更换或取消Azure虚拟机预留实例？
+                                            </a>
+                                            <section>
+                                                <p>
+                                                    自 2027 年 2 月 1 日起，在该日期当天或之后购买的 Azure 虚拟机预留实例将
+                                                    <strong>不再支持
+                                                    <a href="https://docs.azure.cn/zh-cn/cost-management-billing/reservations/exchange-and-refund-azure-reservations">
+                                                    交换。
+                                                    </a>
+                                                    </strong>
+                                                </p>
+                                                <p>
+                                                    此次变更<strong>不适用于</strong>已弃用并即将结束生命周期的虚拟机，以及当前尚不支持 Savings Plan 的云环境。
+                                                </p>
+                                                <p>
+                                                    对于<strong>2027 年 2 月 1 日之前购买且仍处于有效状态的虚拟机预留实例</strong>，在该日期之后仍将保留<strong>最后一次交换机会</strong>；
+                                                    而在<strong>2027 年 2 月 1 日当天或之后购买的预留实例将不再支持交换。</strong>
+                                                </p>
+                                                <p>
+                                                    如果您的工作负载需要在不同服务和区域之间具备更大的灵活性，可以考虑将<strong>Azure Savings Plan</strong>作为适用于动态工作负载的一种折扣方案。
+                                                </p>
+                                                <p>
+                                                    更多信息，请参阅 
+                                                    <a href="https://docs.azure.cn/zh-cn/cost-management-billing/reservations/reservation-exchange-policy-changes">
+                                                        Azure 预留交换策略的变化 - Microsoft Cost Management | Azure Docs
+                                                    </a>。
+                                                </p>
+                                            </section>
+                                        </div>
+                                    </li>
                                 </ul>
                             </div>
                         </div>

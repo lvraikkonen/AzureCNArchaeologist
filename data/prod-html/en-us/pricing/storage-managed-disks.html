@@ -211,7 +211,7 @@
                                         facilitates persistent data storage.
                                     </h4>
                                     <div class="updatetime">
-                                        Updated on：2026/8/13
+                                        Updated on：2026/12/01
                                     </div>
                                 </div>
                             </div>
@@ -364,6 +364,662 @@
                                     <div class="tab-content">
                                         <!-- BEGIN: Table1-Content-->
                                         <div class="tab-panel" id="tabContent2">
+
+                                            <!--Ultra Disk-->
+                                        <div class="scroll-table" style="display: block;">
+                                            <h3>
+                                                Ultra Disk
+                                            </h3>
+                                            <p>
+                                                Ultra Disk is our next generation high performance Solid State
+                                                Drive (SSD) with configurable performance attributes
+                                                that provides the lowest latency and consistent high
+                                                IOPS/throughput. Ultra Disk offers unprecedented and extremely
+                                                scalable performance with sub-millisecond latency. As a customer
+                                                you can start small on IOPS and throughput and adjust
+                                                your performance as your workload becomes more IO intensive.
+                                            </p>
+                                            <p>
+                                                The total cost of Ultra Disk depends on the size of the disk and
+                                                its performance configuration and will be affected by
+                                                the number of disks.
+                                            </p>
+
+                                            <div class="isn3">
+                                                <h4>
+                                                    Snapshots
+                                                </h4>
+                                                <p>
+                                                    You can store incremental snapshots for Premium SSD v2 only
+                                                    on Standard storage. They are charged at ￥0.3/GB per month
+                                                    for Standard LRS snapshot option
+                                                    of the storage occupied by the delta changes since the last
+                                                    snapshot. For example, you are using a managed disk with
+                                                    provisioned size of 128 GB and a used size of 10 GB.
+                                                    The first incremental snapshot is billed only for the used
+                                                    size of 10 GB. Before you create the second snapshot, 20 GB
+                                                    of data is added to the disk. Now, the second
+                                                    incremental snapshot is billed for only 20 GB.
+                                                </p>
+                                                <p>
+                                                    When creating an instant access incremental snapshots from a
+                                                    Premium SSD v2 disk, two charges apply:
+                                                </p>
+                                                <ol>
+                                                    <li>
+                                                        Storage Charge: You are billed only for the additional
+                                                        storage consumed by the snapshot.
+                                                    </li>
+                                                    <li>
+                                                        Restore Charge: A one-time restore fee is charged each
+                                                        time
+                                                        you restore a disk from an instant access incremental
+                                                        snapshot. This fee is calculated based on the
+                                                        provisioned
+                                                        capacity of the disk at the time of restoration.
+                                                    </li>
+                                                </ol>
+                                                <p>
+                                                    For more information, see
+                                                    <a
+                                                        href="https://docs.microsoft.com/en-us/azure/virtual-machines/disks-instant-access-snapshots?tabs=azure-cli%2Cazure-cli-snapshot-state">
+                                                        here
+                                                    </a>.
+                                                </p>
+                                                <p>
+                                                    As part of a limited-time offering, you are not charged for
+                                                    the
+                                                    additional storage consumed by instant access incremental
+                                                    snapshots through January 2027.
+                                                </p>
+                                            </div>
+
+                                            <table cellpadding="0" cellspacing="0"
+                                                id="managed-disks-ultra-disk-snapshots-north-china3" width="100%">
+                                                <thead>
+                                                    <tr>
+                                                        <th>
+                                                            <strong>Instant Access Charges</strong>
+                                                        </th>
+                                                        <th>
+                                                            <strong>Price</strong>
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>
+                                                            Storage Charge
+                                                        </td>
+                                                        <th>
+                                                            ￥0.00164 per GB/hour
+                                                        </th>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            Restore Operation Charge
+                                                        </td>
+                                                        <th>
+                                                            ￥4.07 per provisioned TiB per disk restore
+                                                        </th>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+
+                                            <p>
+                                                Ultra Disk is available in different sizes that provide a
+                                                configurable range of input/output operations per sec
+                                                (IOPS), and a configurable range of throughput (MB/s), and is
+                                                billed on an hourly rate. You choose the option that
+                                                best meets your required storage size, IOPS, and throughput.
+                                                Ultra Disk only supports locally redundant storage (LRS).
+                                                Please refer to
+                                                <a href="https://docs.azure.cn/en-us/storage/common/storage-redundancy">
+                                                    Azure Storage replication page
+                                                </a>
+                                                for more details on redundancy options.
+                                            </p>
+                                            <p>
+                                                The following table summarizes the different configurations
+                                                supported for different disk sizes:
+                                            </p>
+                                            <table cellpadding="0" cellspacing="0"
+                                                id="managed-disks-ultra-disk-north-china3" width="100%">
+                                                <thead>
+                                                    <tr>
+                                                        <th>
+                                                            <strong>Disk Size (GiB)</strong>
+
+                                                        </th>
+                                                        <th>
+                                                            <strong>4</strong>
+                                                        </th>
+                                                        <th>
+                                                            <strong>8</strong>
+                                                        </th>
+                                                        <th>
+                                                            <strong>16</strong>
+                                                        </th>
+                                                        <th>
+                                                            <strong>32</strong>
+                                                        </th>
+                                                        <th>
+                                                            <strong>64</strong>
+                                                        </th>
+                                                        <th>
+                                                            <strong>128</strong>
+                                                        </th>
+                                                        <th>
+                                                            <strong>256</strong>
+                                                        </th>
+                                                        <th>
+                                                            <strong>512</strong>
+                                                        </th>
+                                                        <th>
+                                                            <strong>1,024-65,536 (in increments of 1
+                                                                TiB)</strong>
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>
+                                                            Max IOPs
+                                                        </td>
+                                                        <td align="Center">
+                                                            1,200
+                                                        </td>
+                                                        <td align="Center">
+                                                            2,400
+                                                        </td>
+                                                        <td align="Center">
+                                                            4,800
+                                                        </td>
+                                                        <td align="Center">
+                                                            9,600
+                                                        </td>
+                                                        <td align="Center">
+                                                            19,200
+                                                        </td>
+                                                        <td align="Center">
+                                                            38,400
+                                                        </td>
+                                                        <td align="Center">
+                                                            76,800
+                                                        </td>
+                                                        <td align="Center">
+                                                            153,600
+                                                        </td>
+                                                        <td align="Center">
+                                                            160000
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            Max Throughput (MB/s)
+                                                        </td>
+                                                        <td align="Center">
+                                                            300
+                                                        </td>
+                                                        <td align="Center">
+                                                            600
+                                                        </td>
+                                                        <td align="Center">
+                                                            1,200
+                                                        </td>
+                                                        <td align="Center">
+                                                            2,400
+                                                        </td>
+                                                        <td align="Center">
+                                                            4,000
+                                                        </td>
+                                                        <td align="Center">
+                                                            4,000
+                                                        </td>
+                                                        <td align="Center">
+                                                            4,000
+                                                        </td>
+                                                        <td align="Center">
+                                                            4,000
+                                                        </td>
+                                                        <td align="Center">
+                                                            4000
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            <div class="tags-date">
+                                                <div class="ms-date">
+                                                    <sup>
+                                                        *
+                                                    </sup>
+                                                    Please refer to the Ultra Disk
+                                                    <a href="https://docs.microsoft.com/en-us/azure/virtual-machines/disks-types#ultra-ssd-preview"
+                                                        style="float:none;display: inline-block; background: none;font-size: 12px;left: 0;padding:0px;color: #006FC3;margin-right: 0;">
+                                                        documentation page
+                                                    </a>
+                                                    for the full details on how to configure the disks.
+                                                </div>
+                                            </div>
+                                            <!-- <div class="scroll-table" style="display: block;"></div>                                                 -->
+                                            <table cellpadding="0" cellspacing="0"
+                                                id="managed-disks-ultra-disk-north-china3-config" width="100%">
+                                                <thead>
+                                                    <tr>
+                                                        <th align="left">
+                                                            <strong>
+                                                                Ultra Disk Configuration
+                                                            </strong>
+                                                        </th>
+                                                        <th align="left">
+                                                            <strong>
+                                                                Unit
+                                                            </strong>
+                                                        </th>
+                                                        <th align="left">
+                                                            <strong>
+                                                                Hourly Price
+                                                            </strong>
+                                                        </th>
+                                                        <th align="left">
+                                                            <strong>
+                                                                Monthly Price
+                                                            </strong>
+                                                            <sup>
+                                                                **
+                                                            </sup>
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>
+                                                            Disk Capacity (GiB)
+                                                        </td>
+                                                        <td>
+                                                            GiB
+                                                        </td>
+                                                        <td>
+                                                            ￥0.00167
+                                                        </td>
+                                                        <td>
+                                                            ￥1.242
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            Provisioned IOPS
+                                                        </td>
+                                                        <td>
+                                                            IOPS
+                                                        </td>
+                                                        <td>
+                                                            ￥0.000692
+                                                        </td>
+                                                        <td>
+                                                            ￥0.515
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            Provisioned Throughput (MB/s)
+                                                        </td>
+                                                        <td>
+                                                            MBps
+                                                        </td>
+                                                        <td>
+                                                            ￥0.004874
+                                                        </td>
+                                                        <td>
+                                                            ￥3.626
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            Provisioned vcpu reservation charge
+                                                            <sup>
+                                                                *
+                                                            </sup>
+                                                        </td>
+                                                        <td>
+                                                            vCPU
+                                                        </td>
+                                                        <td>
+                                                            ￥0.06106
+                                                        </td>
+                                                        <td>
+                                                            ￥45.428
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            <div class="tags-date">
+                                                <div class="ms-date">
+                                                    <sup>
+                                                        *
+                                                    </sup>
+                                                    This reservation charge is only imposed if you enable Ultra
+                                                    Disk compatibility on the VM without attaching an
+                                                    Ultra Disk.
+                                                </div>
+                                                <br />
+                                                <div class="ms-date">
+                                                    <sup>
+                                                        **
+                                                    </sup>
+                                                    Price is based on 744 hours per month.
+                                                </div>
+                                            </div>
+                                            <p>
+                                                Ultra Disk is billed based on the provisioned size, provisioned
+                                                IOPS and provisioned throughput. Azure maps the
+                                                provisioned size (rounded up) to the nearest disk size offer.
+                                                Each disk is billed accordingly on an hourly basis. For
+                                                example, if you provisioned a 200 GiB Ultra Disk, with 20,000
+                                                IOPS and 1,000 MB/second and deleted it after 20 hours,
+                                                it will map to the disk size offer of 256 GiB and you'll be
+                                                billed for the 256 GiB, 20,000 IOPS and 1,000 MB/second
+                                                for 20 hours. This is regardless of the amount of actual data
+                                                and number of IOs written to the disk.
+                                            </p>
+                                            <p>
+                                                There is no charge per mount for shared Ultra Disks. You are
+                                                charged for the capacity and total IOPS and throughput on
+                                                the disk. For more details, refer to the
+                                                <a href="https://docs.azure.cn/en-us/virtual-machines/disks-shared">
+                                                    shared disk documentation
+                                                </a>
+                                                .
+                                            </p>
+                                            <p>
+                                                Ultra Disk only supports locally redundant storage (LRS). Please
+                                                refer to
+                                                <a href="https://docs.azure.cn/en-us/storage/common/storage-redundancy">
+                                                    Azure Storage replication page
+                                                </a>
+                                                for more details on redundancy options.
+                                            </p>
+                                            <!-- Ultra Disk End -->
+                                            <p>
+                                                Managed disks are only available for Locally Redundant Storage
+                                                (LRS). Please refer to
+                                                <a href="https://docs.azure.cn/en-us/storage/common/storage-redundancy">
+                                                    Azure Storage replication page
+                                                </a>
+                                                for more
+                                                details on redundancy options.
+                                            </p>
+                                        </div>
+
+                                        <br/>
+
+                                        <!--Premium SSD v2-->
+                                        <div class="scroll-table" style="display: block;">
+                                            <h4>
+                                                Premium SSD v2
+                                            </h4>
+                                            <p>
+                                                Premium SSD v2 is the next-generation Premium SSD offering for
+                                                Azure Disks Storage. Premium SSD v2 Disk Storage is designed for
+                                                performance-sensitive workloads that consistently require low
+                                                average read and write latency combined with high IOPS and
+                                                throughput. This offering is well suited to support data
+                                                intensive workloads such as SQL Server, Oracle Database,
+                                                Cassandra, and Mongo DB.
+                                            </p>
+                                            <p>
+                                                With Premium SSD v2, you can provision the IOPS and throughput
+                                                you need without necessarily purchasing additional storage
+                                                capacity (see table below). As a result, you can
+                                                cost-effectively scale performance when deploying
+                                                transaction-intensive workloads. Premium SSD v2 provides a
+                                                baseline performance of 3,000 IOPS and 125 MB/s for any disk
+                                                size that is offered at no additional cost. Disk storage
+                                                capacity can range from a minimum of 1 GiB to a maximum of 64
+                                                TiBs.
+                                            </p>
+                                            <p>
+                                                Currently, only locally redundant storage (LRS) configurations
+                                                are supported.
+                                            </p>
+                                            <table cellpadding="0" cellspacing="0" id="managed-disks-ssd-v2-no-3"
+                                                width="100%">
+                                                <tbody>
+                                                    <tr>
+                                                        <th align="left">
+                                                            <strong>
+                                                                Disk Size
+                                                            </strong>
+                                                        </th>
+                                                        <th align="left">
+                                                            <strong>
+                                                                Max IOPS
+                                                            </strong>
+                                                        </th>
+                                                        <th align="left">
+                                                            <strong>
+                                                                Max throughput (MB/s)
+                                                            </strong>
+                                                        </th>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            1 GiB-64 TiBs
+                                                        </td>
+                                                        <td>
+                                                            3,000-80,000
+                                                            (Increases by 500 IOPS per GiB)
+
+                                                        </td>
+                                                        <td>
+                                                            125-1,200
+                                                            (Increases by 0.25 MB/s per set IOPS)
+
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            <div class="isn3">
+                                                <h4>
+                                                    Snapshots
+                                                </h4>
+                                                <p>
+                                                    You can store incremental snapshots for Premium SSD v2 only
+                                                    on Standard storage. They are charged at ￥0.3/GB per month
+                                                    for both Standard LRS and ZRS snapshot options
+                                                    of the storage occupied by the delta changes since the last
+                                                    snapshot. For example, you are using a managed disk with
+                                                    provisioned size of 128 GB and a used size of 10 GB.
+                                                    The first incremental snapshot is billed only for the used
+                                                    size of 10 GB. Before you create the second snapshot, 20 GB
+                                                    of data is added to the disk. Now, the second
+                                                    incremental snapshot is billed for only 20 GB.
+                                                </p>
+                                                <p>
+                                                    When creating an instant access incremental snapshots from a
+                                                    Premium SSD v2 disk, two charges apply:
+                                                </p>
+                                                <ol>
+                                                    <li>
+                                                        Storage Charge: You are billed only for the additional
+                                                        storage consumed by the snapshot.
+                                                    </li>
+                                                    <li>
+                                                        Restore Charge: A one-time restore fee is charged each time
+                                                        you restore a disk from an instant access incremental
+                                                        snapshot. This fee is calculated based on the provisioned
+                                                        capacity of the disk at the time of restoration.
+                                                    </li>
+                                                </ol>
+                                                <p>
+                                                    For more information, see
+                                                    <a
+                                                        href="https://docs.microsoft.com/en-us/azure/virtual-machines/disks-instant-access-snapshots?tabs=azure-cli%2Cazure-cli-snapshot-state">
+                                                        here
+                                                    </a>.
+                                                </p>
+                                                <p>
+                                                    As part of a limited-time offering, you are not charged for the
+                                                    additional storage consumed by instant access incremental
+                                                    snapshots through January 2027.
+                                                </p>
+                                            </div>
+
+                                            <table cellpadding="0" cellspacing="0"
+                                                id="managed-disks-SSD-V2-snapshots-north-china3" width="100%">
+                                                <thead>
+                                                    <tr>
+                                                        <th>
+                                                            <strong>Instant Access Charges</strong>
+                                                        </th>
+                                                        <th>
+                                                            <strong>Price</strong>
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>
+                                                            Storage Charge
+                                                        </td>
+                                                        <th>
+                                                            ￥0.00164 per GB/hour
+                                                        </th>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            Restore Operation Charge
+                                                        </td>
+                                                        <th>
+                                                            ￥4.07 per provisioned TiB per disk restore
+                                                        </th>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+
+                                            <h4>
+                                                Pricing
+                                            </h4>
+                                            <p>
+                                                The total cost of Premium SSD v2 Disk Storage will depend on the
+                                                size and number of disks you provision and their configurations.
+                                            </p>
+                                            <p>
+                                                Premium SSD v2 disks will be billed hourly and provide different
+                                                disk sizes with a configurable range of input/output operations
+                                                per second (IOPS) and throughput
+                                                measured in MB/s. You can choose the configuration that best
+                                                meets your workload requirements in terms of storage capacity,
+                                                IOPS, and throughput.
+                                                Disk storage capacity, IOPS, and throughput will be charged
+                                                separately.
+                                            </p>
+                                            <p>
+                                                Premium SSD v2 currently supports locally redundant storage
+                                                (LRS). Please refer to <a
+                                                    href="https://docs.azure.cn/en-us/storage/common/storage-redundancy"
+                                                    style="margin: 0px; font-size: 15.5px;">
+                                                    Azure Storage replication page
+                                                </a> for more details on redundancy options.
+                                            </p>
+                                            <p>
+                                                The following table summarizes the pricing structure for Premium
+                                                SSD v2:
+                                            </p>
+
+                                            <table cellpadding="0" cellspacing="0" id="managed-disks-ssd-v2-kz-no3"
+                                                width="100%">
+                                                <tbody>
+                                                    <tr>
+                                                        <th align="left">
+                                                            <strong>
+                                                                Premium SSD v2 Configuration
+                                                            </strong>
+                                                        </th>
+                                                        <th align="left">
+                                                            <strong>
+                                                                Unit
+                                                            </strong>
+                                                        </th>
+                                                        <th align="left">
+                                                            <strong>
+                                                                Monthly Price
+                                                            </strong>
+                                                        </th>
+                                                        <th align="left">
+                                                            <strong>
+                                                                Hourly Price
+                                                            </strong>
+                                                        </th>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            Disk Capacity
+                                                        </td>
+                                                        <td>
+                                                            GiB
+                                                        </td>
+                                                        <td>
+                                                            ￥0.85/GiB
+                                                        </td>
+                                                        <td>
+                                                            ￥0.0011
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            Provisioned IOPS
+                                                        </td>
+                                                        <td>
+                                                            IOPS
+                                                        </td>
+                                                        <td>
+                                                            Up to 3,000 IOPS at no additional cost
+                                                            ￥0.054/provisioned IOPS over 3,000 IOPS
+
+                                                        </td>
+                                                        <td>
+                                                            Up to 3,000 IOPS at no additional cost
+                                                            ￥0.000072/provisioned IOPS over 3,000 IOPS
+
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            Provisioned Throughput
+                                                        </td>
+                                                        <td>
+                                                            MB/s
+                                                        </td>
+                                                        <td>
+                                                            Up to 125 MB/s at no additional cost
+                                                            ￥0.415/provisioned MB/s over 125 MB/s
+
+                                                        </td>
+                                                        <td>
+                                                            Up to 125 MB/s at no additional cost
+                                                            ￥0.000558/provisioned MB/s over 125 MB/s
+
+                                                        </td>
+                                                    </tr>
+
+                                                </tbody>
+                                            </table>
+                                            <p>
+                                                Please refer to <a
+                                                    href="https://docs.microsoft.com/en-us/azure/virtual-machines/disks-types#ultra-ssd-preview">
+                                                    documentation</a>for information about availability and
+                                                features of Premium SSD v2. Pricing in the pricing table is
+                                                for informational purposes, true availability of this
+                                                service can be found in <a
+                                                    href="https://docs.microsoft.com/en-us/azure/virtual-machines/disks-types#ultra-ssd-preview">
+                                                    documentation</a>.
+                                            </p>
+                                        </div>
+
+                                        <br />
+
+                                        <!--Premium SSD Managed Disks-->                  
                                             <div>
                                                 <h4>
                                                     Premium SSD Managed Disks
@@ -474,133 +1130,6 @@
                                                     only 20
                                                     GB.
                                                 </p>
-                                                <!--
-                                            <div class="tags-date">
-                                                <div class="ms-date">*The following prices are tax-inclusive.</div>
-                                            </div>
-                                            <table cellpadding="0" cellspacing="0" width="100%" id="managed-disks-premium-ssd-snapshot-east3">
-                                                <tr>
-                                                    <th align="left"><strong></strong></th>
-                                                    <th align="left"><strong>Price per month</strong></th>
-                                                </tr>
-                                                <tr>
-                                                    <td>Standard HDD</td>
-                                                    <td>￥1.587/GB</td>
-                                                </tr>
-                                                <tr>
-                                                    <td>Premium SSD</td>
-                                                    <td>￥3.0589/GB</td>
-                                                </tr>
-                                            </table>
-                                            <table cellpadding="0" cellspacing="0" width="100%" id="managed-disks-premium-ssd-snapshot">
-                                                <tr>
-                                                    <th align="left"><strong></strong></th>
-                                                    <th align="left"><strong>Price per month</strong></th>
-                                                </tr>
-                                                <tr>
-                                                    <td>Standard HDD</td>
-                                                    <td>￥1.221/GB</td>
-                                                </tr>
-                                                <tr>
-                                                    <td>Premium SSD</td>
-                                                    <td>￥2.338/GB</td>
-                                                </tr>
-                                            </table> -->
-
-                                                <!--北二 加密方案-->
-                                                <!--                                                 <div>
-                                                    <p>
-                                                        Azure confidential VMs offer a new and enhanced opt-in disk
-                                                        encryption scheme called confidential disk encryption.
-                                                        This scheme protects all critical partitions of the disk. It
-                                                        also binds disk encryption keys to the virtual
-                                                        machine's TPM and makes the protected disk content accessible
-                                                        only to the VM.
-                                                        More information on confidential OS disk encryption can be found
-                                                        here -
-                                                        <a
-                                                            href="https://docs.microsoft.com/en-us/azure/confidential-computing/confidential-vm-overview#confidential-os-disk-encryption">
-                                                            Confidential OS Disk Encryption </a>.
-                                                        This encryption scheme carries a charge in addition to the disk
-                                                        price.
-                                                    </p> -->
-                                                <!-- <table cellpadding="0" cellspacing="0" width="100%"  id="managed-disks-encryption-solution-n3">
-                                                    <thead>
-                                                    <tr>
-                                                        <th>
-                                                        </th>
-                                                        <th>
-                                                            Redundancy
-                                                        </th>
-                                                        <th>
-                                                            Price per GiB per Month
-                                                        </th>
-                                                    </tr>
-                                                    </thead>
-                                                    <tbody>
-                                                    <tr>
-                                                        <td>
-                                                            Premium SSD Managed Disks
-                                                        </td>
-                                                        <th>
-                                                            LRS
-                                                        </th>
-                                                        <th>
-                                                            ￥0.001776
-                                                        </th>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Premium SSD Managed Disks
-                                                        </td>
-                                                        <th>
-                                                            ZRS
-                                                        </th>
-                                                        <th>
-                                                            ￥0.002658
-                                                        </th>
-                                                    </tr>
-                                                    </tbody>
-                                                </table> -->
-
-                                                <!-- <table cellpadding="0" cellspacing="0" width="100%"  id="managed-disks-encryption-solution-n2e2n3">
-                                                    <thead>
-                                                    <tr>
-                                                        <th>
-                                                        </th>
-                                                        <th>
-                                                            Redundancy
-                                                        </th>
-                                                        <th>
-                                                            Price per GiB per Month
-                                                        </th>
-                                                    </tr>
-                                                    </thead>
-                                                    <tbody>
-                                                    <tr>
-                                                        <td>
-                                                            Premium SSD Managed Disks
-                                                        </td>
-                                                        <th>
-                                                            LRS
-                                                        </th>
-                                                        <th>
-                                                            ￥0.000276
-                                                        </th>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Premium SSD Managed Disks
-                                                        </td>
-                                                        <th>
-                                                            ZRS
-                                                        </th>
-                                                        <th>
-                                                            N/A
-                                                        </th>
-                                                    </tr>
-                                                    </tbody>
-                                                </table> -->
                                             </div>
 
 
@@ -654,6 +1183,7 @@
                                                     hours of usage per month.
                                                 </div>
                                             </div>
+
                                             <h4>LRS</h4>
                                             <table cellpadding="0" cellspacing="0" id="managed-disks-premium-region3"
                                                 width="100%">
@@ -1933,272 +2463,7 @@
 
                                         <br />
 
-                                        <!--S 以下是case： 现有页面新服务添加：托管磁盘 ^ 更新Premium SSD v2官网价格-->
-                                        <div class="scroll-table" style="display: block;">
-                                            <h4>
-                                                Premium SSD v2
-                                            </h4>
-                                            <p>
-                                                Premium SSD v2 is the next-generation Premium SSD offering for
-                                                Azure Disks Storage. Premium SSD v2 Disk Storage is designed for
-                                                performance-sensitive workloads that consistently require low
-                                                average read and write latency combined with high IOPS and
-                                                throughput. This offering is well suited to support data
-                                                intensive workloads such as SQL Server, Oracle Database,
-                                                Cassandra, and Mongo DB.
-                                            </p>
-                                            <p>
-                                                With Premium SSD v2, you can provision the IOPS and throughput
-                                                you need without necessarily purchasing additional storage
-                                                capacity (see table below). As a result, you can
-                                                cost-effectively scale performance when deploying
-                                                transaction-intensive workloads. Premium SSD v2 provides a
-                                                baseline performance of 3,000 IOPS and 125 MB/s for any disk
-                                                size that is offered at no additional cost. Disk storage
-                                                capacity can range from a minimum of 1 GiB to a maximum of 64
-                                                TiBs.
-                                            </p>
-                                            <p>
-                                                Currently, only locally redundant storage (LRS) configurations
-                                                are supported.
-                                            </p>
-                                            <table cellpadding="0" cellspacing="0" id="managed-disks-ssd-v2-no-3"
-                                                width="100%">
-                                                <tbody>
-                                                    <tr>
-                                                        <th align="left">
-                                                            <strong>
-                                                                Disk Size
-                                                            </strong>
-                                                        </th>
-                                                        <th align="left">
-                                                            <strong>
-                                                                Max IOPS
-                                                            </strong>
-                                                        </th>
-                                                        <th align="left">
-                                                            <strong>
-                                                                Max throughput (MB/s)
-                                                            </strong>
-                                                        </th>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            1 GiB-64 TiBs
-                                                        </td>
-                                                        <td>
-                                                            3,000-80,000
-                                                            (Increases by 500 IOPS per GiB)
-
-                                                        </td>
-                                                        <td>
-                                                            125-1,200
-                                                            (Increases by 0.25 MB/s per set IOPS)
-
-                                                        </td>
-                                                    </tr>
-                                                </tbody>
-                                            </table>
-                                            <div class="isn3">
-                                                <h4>
-                                                    Snapshots
-                                                </h4>
-                                                <p>
-                                                    You can store incremental snapshots for Premium SSD v2 only
-                                                    on Standard storage. They are charged at ￥0.3/GB per month
-                                                    for both Standard LRS and ZRS snapshot options
-                                                    of the storage occupied by the delta changes since the last
-                                                    snapshot. For example, you are using a managed disk with
-                                                    provisioned size of 128 GB and a used size of 10 GB.
-                                                    The first incremental snapshot is billed only for the used
-                                                    size of 10 GB. Before you create the second snapshot, 20 GB
-                                                    of data is added to the disk. Now, the second
-                                                    incremental snapshot is billed for only 20 GB.
-                                                </p>
-                                                <p>
-                                                    When creating an instant access incremental snapshots from a
-                                                    Premium SSD v2 disk, two charges apply:
-                                                </p>
-                                                <ol>
-                                                    <li>
-                                                        Storage Charge: You are billed only for the additional
-                                                        storage consumed by the snapshot.
-                                                    </li>
-                                                    <li>
-                                                        Restore Charge: A one-time restore fee is charged each time
-                                                        you restore a disk from an instant access incremental
-                                                        snapshot. This fee is calculated based on the provisioned
-                                                        capacity of the disk at the time of restoration.
-                                                    </li>
-                                                </ol>
-                                                <p>
-                                                    For more information, see
-                                                    <a
-                                                        href="https://docs.microsoft.com/en-us/azure/virtual-machines/disks-instant-access-snapshots?tabs=azure-cli%2Cazure-cli-snapshot-state">
-                                                        here
-                                                    </a>.
-                                                </p>
-                                                <p>
-                                                    As part of a limited-time offering, you are not charged for the
-                                                    additional storage consumed by instant access incremental
-                                                    snapshots through January 2027.
-                                                </p>
-                                            </div>
-
-                                            <table cellpadding="0" cellspacing="0"
-                                                id="managed-disks-SSD-V2-snapshots-north-china3" width="100%">
-                                                <thead>
-                                                    <tr>
-                                                        <th>
-                                                            <strong>Instant Access Charges</strong>
-                                                        </th>
-                                                        <th>
-                                                            <strong>Price</strong>
-                                                        </th>
-                                                    </tr>
-                                                </thead>
-                                                <tbody>
-                                                    <tr>
-                                                        <td>
-                                                            Storage Charge
-                                                        </td>
-                                                        <th>
-                                                            ￥0.00164 per GB/hour
-                                                        </th>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Restore Operation Charge
-                                                        </td>
-                                                        <th>
-                                                            ￥4.07 per provisioned TiB per disk restore
-                                                        </th>
-                                                    </tr>
-                                                </tbody>
-                                            </table>
-
-                                            <h4>
-                                                Pricing
-                                            </h4>
-                                            <p>
-                                                The total cost of Premium SSD v2 Disk Storage will depend on the
-                                                size and number of disks you provision and their configurations.
-                                            </p>
-                                            <p>
-                                                Premium SSD v2 disks will be billed hourly and provide different
-                                                disk sizes with a configurable range of input/output operations
-                                                per second (IOPS) and throughput
-                                                measured in MB/s. You can choose the configuration that best
-                                                meets your workload requirements in terms of storage capacity,
-                                                IOPS, and throughput.
-                                                Disk storage capacity, IOPS, and throughput will be charged
-                                                separately.
-                                            </p>
-                                            <p>
-                                                Premium SSD v2 currently supports locally redundant storage
-                                                (LRS). Please refer to <a
-                                                    href="https://docs.azure.cn/en-us/storage/common/storage-redundancy"
-                                                    style="margin: 0px; font-size: 15.5px;">
-                                                    Azure Storage replication page
-                                                </a> for more details on redundancy options.
-                                            </p>
-                                            <p>
-                                                The following table summarizes the pricing structure for Premium
-                                                SSD v2:
-                                            </p>
-
-                                            <table cellpadding="0" cellspacing="0" id="managed-disks-ssd-v2-kz-no3"
-                                                width="100%">
-                                                <tbody>
-                                                    <tr>
-                                                        <th align="left">
-                                                            <strong>
-                                                                Premium SSD v2 Configuration
-                                                            </strong>
-                                                        </th>
-                                                        <th align="left">
-                                                            <strong>
-                                                                Unit
-                                                            </strong>
-                                                        </th>
-                                                        <th align="left">
-                                                            <strong>
-                                                                Monthly Price
-                                                            </strong>
-                                                        </th>
-                                                        <th align="left">
-                                                            <strong>
-                                                                Hourly Price
-                                                            </strong>
-                                                        </th>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Disk Capacity
-                                                        </td>
-                                                        <td>
-                                                            GiB
-                                                        </td>
-                                                        <td>
-                                                            ￥0.85/GiB
-                                                        </td>
-                                                        <td>
-                                                            ￥0.0011
-                                                        </td>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Provisioned IOPS
-                                                        </td>
-                                                        <td>
-                                                            IOPS
-                                                        </td>
-                                                        <td>
-                                                            Up to 3,000 IOPS at no additional cost
-                                                            ￥0.054/provisioned IOPS over 3,000 IOPS
-
-                                                        </td>
-                                                        <td>
-                                                            Up to 3,000 IOPS at no additional cost
-                                                            ￥0.000072/provisioned IOPS over 3,000 IOPS
-
-                                                        </td>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Provisioned Throughput
-                                                        </td>
-                                                        <td>
-                                                            MB/s
-                                                        </td>
-                                                        <td>
-                                                            Up to 125 MB/s at no additional cost
-                                                            ￥0.415/provisioned MB/s over 125 MB/s
-
-                                                        </td>
-                                                        <td>
-                                                            Up to 125 MB/s at no additional cost
-                                                            ￥0.000558/provisioned MB/s over 125 MB/s
-
-                                                        </td>
-                                                    </tr>
-
-                                                </tbody>
-                                            </table>
-                                            <p>
-                                                Please refer to <a
-                                                    href="https://docs.microsoft.com/en-us/azure/virtual-machines/disks-types#ultra-ssd-preview">
-                                                    documentation</a>for information about availability and
-                                                features of Premium SSD v2. Pricing in the pricing table is
-                                                for informational purposes, true availability of this
-                                                service can be found in <a
-                                                    href="https://docs.microsoft.com/en-us/azure/virtual-machines/disks-types#ultra-ssd-preview">
-                                                    documentation</a>.
-                                            </p>
-                                        </div>
-
-                                        <br />
-                                        <!-- E case：现有页面新服务添加：托管磁盘 ^ 更新Premium SSD v2官网价格 -->
+                                        <!-- Standard SSD-->
                                         <h4>
                                             Standard SSD Managed Disks
                                         </h4>
@@ -2286,38 +2551,7 @@
                                             snapshot. Now, the second incremental snapshot is billed for only 20
                                             GB.
                                         </p>
-                                        <!--
-                                            <div class="tags-date">
-                                                <div class="ms-date">*The following prices are tax-inclusive.</div>
-                                            </div>
-                                            <table cellpadding="0" cellspacing="0" width="100%" id="managed-disks-standard-ssd-snapshot-east3">
-                                                <tr>
-                                                    <th align="left"><strong></strong></th>
-                                                    <th align="left"><strong>Price per month</strong></th>
-                                                </tr>
-                                                <tr>
-                                                    <td>Standard HDD</td>
-                                                    <td>￥1.587/GB</td>
-                                                </tr>
-                                                <tr>
-                                                    <td>Premium SSD</td>
-                                                    <td>￥3.0589/GB</td>
-                                                </tr>
-                                            </table>
-                                            <table cellpadding="0" cellspacing="0" width="100%" id="managed-disks-standard-ssd-snapshot">
-                                                <tr>
-                                                    <th align="left"><strong></strong></th>
-                                                    <th align="left"><strong>Price per month</strong></th>
-                                                </tr>
-                                                <tr>
-                                                    <td>Standard HDD</td>
-                                                    <td>￥1.221/GB</td>
-                                                </tr>
-                                                <tr>
-                                                    <td>Premium SSD</td>
-                                                    <td>￥2.338/GB</td>
-                                                </tr>
-                                            </table> -->
+                                        
                                         <div class="tags-date">
                                             <div class="ms-date">
                                                 *The following prices are tax-inclusive.
@@ -2700,16 +2934,16 @@
                                                     4 GiB
                                                 </td>
                                                 <td>
-                                                    ￥3
+                                                    ￥4.58
                                                 </td>
                                                 <td>
-                                                    6,800
+                                                    13,600
                                                 </td>
                                                 <td>
-                                                    ￥10.12
+                                                    ￥20.24
                                                 </td>
                                                 <td>
-                                                    ￥13.12
+                                                    ￥24.82
                                                 </td>
                                                 <td>
                                                     Up to 120
@@ -2729,16 +2963,16 @@
                                                     8 GiB
                                                 </td>
                                                 <td>
-                                                    ￥6.07
+                                                    ￥9.09
                                                 </td>
                                                 <td>
-                                                    13,400
+                                                    26,800
                                                 </td>
                                                 <td>
-                                                    ￥19.94
+                                                    ￥39.88
                                                 </td>
                                                 <td>
-                                                    ￥26.01
+                                                    ￥48.97
                                                 </td>
                                                 <td>
                                                     Up to 120
@@ -2747,7 +2981,7 @@
                                                     Up to 25 MB/second
                                                 </td>
                                                 <td>
-                                                    ￥0.61
+                                                    ￥0.6
                                                 </td>
                                             </tr>
                                             <tr>
@@ -2758,16 +2992,16 @@
                                                     16 GiB
                                                 </td>
                                                 <td>
-                                                    ￥12.13
+                                                    ￥18.19
                                                 </td>
                                                 <td>
-                                                    26,600
+                                                    53,200
                                                 </td>
                                                 <td>
-                                                    ￥39.58
+                                                    ￥79.16
                                                 </td>
                                                 <td>
-                                                    ￥51.71
+                                                    ￥97.35
                                                 </td>
                                                 <td>
                                                     Up to 120
@@ -2787,16 +3021,16 @@
                                                     32 GiB
                                                 </td>
                                                 <td>
-                                                    ￥19.08
+                                                    ￥28.62
                                                 </td>
                                                 <td>
-                                                    43,400
+                                                    86,800
                                                 </td>
                                                 <td>
-                                                    ￥64.58
+                                                    ￥129.16
                                                 </td>
                                                 <td>
-                                                    ￥83.66
+                                                    ￥157.78
                                                 </td>
                                                 <td>
                                                     Up to 120
@@ -2816,16 +3050,16 @@
                                                     64 GiB
                                                 </td>
                                                 <td>
-                                                    ￥38.16
+                                                    ￥28.62
                                                 </td>
                                                 <td>
-                                                    81,200
+                                                    86,800
                                                 </td>
                                                 <td>
-                                                    ￥120.83
+                                                    ￥129.16
                                                 </td>
                                                 <td>
-                                                    ￥158.99
+                                                    ￥157.78
                                                 </td>
                                                 <td>
                                                     Up to 240
@@ -2845,16 +3079,16 @@
                                                     128 GiB
                                                 </td>
                                                 <td>
-                                                    ￥76.32
+                                                    ￥57.24
                                                 </td>
                                                 <td>
-                                                    147,200
+                                                    162,400
                                                 </td>
                                                 <td>
-                                                    ￥219.03
+                                                    ￥241.65
                                                 </td>
                                                 <td>
-                                                    ￥295.35
+                                                    ￥298.89
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -2874,16 +3108,16 @@
                                                     256 GiB
                                                 </td>
                                                 <td>
-                                                    ￥152.64
+                                                    ￥228.96
                                                 </td>
                                                 <td>
-                                                    274,000
+                                                    548,000
                                                 </td>
                                                 <td>
-                                                    ￥407.71
+                                                    ￥815.42
                                                 </td>
                                                 <td>
-                                                    ￥560.35
+                                                    ￥1,044.38
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -2903,16 +3137,16 @@
                                                     512 GiB
                                                 </td>
                                                 <td>
-                                                    ￥305.28
+                                                    ￥457.92
                                                 </td>
                                                 <td>
-                                                    502,000
+                                                    1,004,000
                                                 </td>
                                                 <td>
-                                                    ￥746.98
+                                                    ￥1,493.95
                                                 </td>
                                                 <td>
-                                                    ￥1,052.26
+                                                    ￥1,951.87
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -2932,16 +3166,16 @@
                                                     1 TiB
                                                 </td>
                                                 <td>
-                                                    ￥610.56
+                                                    ￥915.84
                                                 </td>
                                                 <td>
-                                                    829,200
+                                                    1,658,400
                                                 </td>
                                                 <td>
-                                                    ￥1,233.85
+                                                    ￥2,467.7
                                                 </td>
                                                 <td>
-                                                    ￥1,844.41
+                                                    ￥3,383.54
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -2961,16 +3195,16 @@
                                                     2 TiB
                                                 </td>
                                                 <td>
-                                                    ￥1,221.12
+                                                    ￥1,831.68
                                                 </td>
                                                 <td>
-                                                    893,000
+                                                    1,786,000
                                                 </td>
                                                 <td>
-                                                    ￥1,328.78
+                                                    ￥2,657.57
                                                 </td>
                                                 <td>
-                                                    ￥2,549.90
+                                                    ￥4,489.25
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -2990,16 +3224,16 @@
                                                     4 TiB
                                                 </td>
                                                 <td>
-                                                    ￥2,442.24
+                                                    ￥3,663.36
                                                 </td>
                                                 <td>
-                                                    1,578,400
+                                                    3,156,800
                                                 </td>
                                                 <td>
-                                                    ￥2,348.66
+                                                    ￥4,697.32
                                                 </td>
                                                 <td>
-                                                    ￥4,790.90
+                                                    ￥8,360.68
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -3019,16 +3253,16 @@
                                                     8 TiB
                                                 </td>
                                                 <td>
-                                                    ￥4,884.48
+                                                    ￥7,326.72
                                                 </td>
                                                 <td>
-                                                    2,777,500
+                                                    5,555,000
                                                 </td>
                                                 <td>
-                                                    ￥4,132.92
+                                                    ￥8,265.84
                                                 </td>
                                                 <td>
-                                                    ￥9,017.40
+                                                    ￥15,592.56
                                                 </td>
                                                 <td>
                                                     Up to 2,000
@@ -3048,16 +3282,16 @@
                                                     16 TiB
                                                 </td>
                                                 <td>
-                                                    ￥9,768.96
+                                                    ￥14,653.44
                                                 </td>
                                                 <td>
-                                                    4,379,300
+                                                    8,758,600
                                                 </td>
                                                 <td>
-                                                    ￥4,132.92
+                                                    ￥13,032.8
                                                 </td>
                                                 <td>
-                                                    ￥16,285.36
+                                                    ￥27,686.24
                                                 </td>
                                                 <td>
                                                     Up to 4,000
@@ -3077,16 +3311,16 @@
                                                     32 TiB (32767 GiB)
                                                 </td>
                                                 <td>
-                                                    ￥19,537.92
+                                                    ￥29,306.88
                                                 </td>
                                                 <td>
-                                                    9,478,400
+                                                    18,956,800
                                                 </td>
                                                 <td>
-                                                    ￥14,103.86
+                                                    ￥28,207.72
                                                 </td>
                                                 <td>
-                                                    ￥33,641.78
+                                                    ￥57,514.6
                                                 </td>
                                                 <td>
                                                     Up to 6,000
@@ -3419,13 +3653,13 @@
                                                             ￥4.58
                                                         </td>
                                                         <td>
-                                                            6,800
+                                                            15,600
                                                         </td>
                                                         <td>
-                                                            ￥10.12
+                                                            ￥23.21
                                                         </td>
                                                         <td>
-                                                            ￥14.70
+                                                            ￥27.79
                                                         </td>
 
                                                         <td>
@@ -3449,13 +3683,13 @@
                                                             ￥9.09
                                                         </td>
                                                         <td>
-                                                            13,400
+                                                            30,800
                                                         </td>
                                                         <td>
-                                                            ￥19.94
+                                                            ￥45.83
                                                         </td>
                                                         <td>
-                                                            ￥29.03
+                                                            ￥54.92
                                                         </td>
                                                         <td>
                                                             Up to 120
@@ -3478,13 +3712,13 @@
                                                             ￥18.19
                                                         </td>
                                                         <td>
-                                                            26,600
+                                                            61,200
                                                         </td>
                                                         <td>
-                                                            ￥39.58
+                                                            ￥91.07
                                                         </td>
                                                         <td>
-                                                            ￥57.77
+                                                            ￥109.26
                                                         </td>
                                                         <td>
                                                             Up to 120
@@ -3507,13 +3741,13 @@
                                                             ￥28.62
                                                         </td>
                                                         <td>
-                                                            43,400
+                                                            122,000
                                                         </td>
                                                         <td>
-                                                            ￥64.58
+                                                            ￥181.54
                                                         </td>
                                                         <td>
-                                                            ￥93.20
+                                                            ￥210.16
                                                         </td>
                                                         <td>
                                                             Up to 120
@@ -3536,13 +3770,13 @@
                                                             ￥28.62
                                                         </td>
                                                         <td>
-                                                            43,400
+                                                            228,800
                                                         </td>
                                                         <td>
-                                                            ￥64.58
+                                                            ￥340.45
                                                         </td>
                                                         <td>
-                                                            ￥93.20
+                                                            ￥369.07
                                                         </td>
                                                         <td>
                                                             Up to 240
@@ -3565,13 +3799,13 @@
                                                             ￥57.24
                                                         </td>
                                                         <td>
-                                                            81,200
+                                                            428,000
                                                         </td>
                                                         <td>
-                                                            ￥120.83
+                                                            ￥636.86
                                                         </td>
                                                         <td>
-                                                            ￥178.07
+                                                            ￥694.1
                                                         </td>
                                                         <td>
                                                             Up to 500
@@ -3594,13 +3828,13 @@
                                                             ￥228.96
                                                         </td>
                                                         <td>
-                                                            274,000
+                                                            796,800
                                                         </td>
                                                         <td>
-                                                            ￥407.71
+                                                            ￥1,185.64
                                                         </td>
                                                         <td>
-                                                            ￥636.67
+                                                            ￥1,414.6
                                                         </td>
                                                         <td>
                                                             Up to 500
@@ -3623,13 +3857,13 @@
                                                             ￥457.92
                                                         </td>
                                                         <td>
-                                                            502,000
+                                                            1,475,200
                                                         </td>
                                                         <td>
-                                                            ￥746.98
+                                                            ￥2,195.1
                                                         </td>
                                                         <td>
-                                                            ￥1,204.90
+                                                            ￥2,653.02
                                                         </td>
                                                         <td>
                                                             Up to 500
@@ -3652,13 +3886,13 @@
                                                             ￥915.84
                                                         </td>
                                                         <td>
-                                                            829,200
+                                                            2,477,600
                                                         </td>
                                                         <td>
-                                                            ￥1,233.85
+                                                            ￥3,686.67
                                                         </td>
                                                         <td>
-                                                            ￥2,149.69
+                                                            ￥4,602.51
                                                         </td>
                                                         <td>
                                                             Up to 500
@@ -3681,13 +3915,13 @@
                                                             ￥1,831.68
                                                         </td>
                                                         <td>
-                                                            893,000
+                                                            2,689,400
                                                         </td>
                                                         <td>
-                                                            ￥1,328.78
+                                                            ￥4,001.83
                                                         </td>
                                                         <td>
-                                                            ￥3,160.46
+                                                            ￥5,833.51
                                                         </td>
                                                         <td>
                                                             Up to 500
@@ -3710,13 +3944,13 @@
                                                             ￥3,663.36
                                                         </td>
                                                         <td>
-                                                            1,578,400
+                                                            4,811,200
                                                         </td>
                                                         <td>
-                                                            ￥2,348.66
+                                                            ￥7,159.07
                                                         </td>
                                                         <td>
-                                                            ￥6,012.02
+                                                            ￥10,822.43
                                                         </td>
                                                         <td>
                                                             Up to 500
@@ -3739,13 +3973,13 @@
                                                             ￥7,326.72
                                                         </td>
                                                         <td>
-                                                            2,777,500
+                                                            8,487,800
                                                         </td>
                                                         <td>
-                                                            ￥4,132.92
+                                                            ￥12,629.85
                                                         </td>
                                                         <td>
-                                                            ￥11,459.64
+                                                            ￥19,956.57
                                                         </td>
                                                         <td>
                                                             Up to 2,000
@@ -3768,13 +4002,13 @@
                                                             ￥14,653.44
                                                         </td>
                                                         <td>
-                                                            4,379,300
+                                                            14,706,200
                                                         </td>
                                                         <td>
-                                                            ￥6,516.40
+                                                            ￥21,882.83
                                                         </td>
                                                         <td>
-                                                            ￥21,169.84
+                                                            ￥36,536.27
                                                         </td>
                                                         <td>
                                                             Up to 4,000
@@ -3797,13 +4031,13 @@
                                                             ￥29,306.88
                                                         </td>
                                                         <td>
-                                                            9,478,400
+                                                            29,412,400
                                                         </td>
                                                         <td>
-                                                            ￥14,103.86
+                                                            ￥43,765.65
                                                         </td>
                                                         <td>
-                                                            ￥43,410.74
+                                                            ￥73,072.53
                                                         </td>
                                                         <td>
                                                             Up to 6,000
@@ -3836,6 +4070,7 @@
 
                                         <br />
 
+                                        <!--Standard HDD-->
                                         <h4>
                                             Standard HDD Managed Disks
                                         </h4>
@@ -3898,37 +4133,7 @@
                                             snapshot. Now, the second incremental snapshot is
                                             billed for only 20 GB.
                                         </p>
-                                        <!-- <div class="tags-date">
-                                                <div class="ms-date">*The following prices are tax-inclusive.</div>
-                                            </div>
-                                            <table cellpadding="0" cellspacing="0" width="100%" id="managed-disks-standard-hhd-snapshot-east3">
-                                                <tr>
-                                                    <th align="left"><strong></strong></th>
-                                                    <th align="left"><strong>Price per month</strong></th>
-                                                </tr>
-                                                <tr>
-                                                    <td>Standard HDD</td>
-                                                    <td>￥1.587/GB</td>
-                                                </tr>
-                                                <tr>
-                                                    <td>Incremental HDD</td>
-                                                    <td>￥0.39/GB</td>
-                                                </tr>
-                                            </table>
-                                            <table cellpadding="0" cellspacing="0" width="100%" id="managed-disks-standard-hhd-snapshot">
-                                                <tr>
-                                                    <th align="left"><strong></strong></th>
-                                                    <th align="left"><strong>Price per month</strong></th>
-                                                </tr>
-                                                <tr>
-                                                    <td>Standard HDD</td>
-                                                    <td>￥1.221/GB</td>
-                                                </tr>
-                                                <tr>
-                                                    <td>Incremental HDD</td>
-                                                    <td>￥0.3/GB</td>
-                                                </tr>
-                                            </table> -->
+                                        
                                         <!-- <p>以下价格反映了 50% 的促销折扣。促销活动将持续至 2017 年 9 月 30 日。</p> -->
                                         <div class="tags-date">
                                             <div class="ms-date">
@@ -4327,10 +4532,10 @@
                                                     450,000
                                                 </td>
                                                 <td>
-                                                    ￥220.97
+                                                    ￥167.40
                                                 </td>
                                                 <td>
-                                                    ￥229.61
+                                                    ￥176.04
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -4353,10 +4558,10 @@
                                                     858,000
                                                 </td>
                                                 <td>
-                                                    ￥421.31
+                                                    ￥319.20
                                                 </td>
                                                 <td>
-                                                    ￥438.59
+                                                    ￥336.48
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -4379,10 +4584,10 @@
                                                     1,600,000
                                                 </td>
                                                 <td>
-                                                    ￥785.66
+                                                    ￥595.20
                                                 </td>
                                                 <td>
-                                                    ￥820.22
+                                                    ￥629.76
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -4405,10 +4610,10 @@
                                                     3,000,000
                                                 </td>
                                                 <td>
-                                                    ￥1,473.12
+                                                    ￥1,116.00
                                                 </td>
                                                 <td>
-                                                    ￥1,542.24
+                                                    ￥1,185.12
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -4431,10 +4636,10 @@
                                                     5,700,000
                                                 </td>
                                                 <td>
-                                                    ￥2,798.93
+                                                    ￥2,120.40
                                                 </td>
                                                 <td>
-                                                    ￥2,937.17
+                                                    ￥2,258.64
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -4457,10 +4662,10 @@
                                                     10,100,000
                                                 </td>
                                                 <td>
-                                                    ￥4,959.50
+                                                    ￥3,757.20
                                                 </td>
                                                 <td>
-                                                    ￥5,235.98
+                                                    ￥4,033.68
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -4483,10 +4688,10 @@
                                                     14,200,000
                                                 </td>
                                                 <td>
-                                                    ￥6,972.77
+                                                    ￥5,282.40
                                                 </td>
                                                 <td>
-                                                    ￥7,525.73
+                                                    ￥5,835.36
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -4509,10 +4714,10 @@
                                                     26,800,000
                                                 </td>
                                                 <td>
-                                                    ￥13,159.87
+                                                    ￥9,969.60
                                                 </td>
                                                 <td>
-                                                    ￥14,265.79
+                                                    ￥11,075.52
                                                 </td>
                                                 <td>
                                                     Up to 500
@@ -4535,10 +4740,10 @@
                                                     51,000,000
                                                 </td>
                                                 <td>
-                                                    ￥25,043.04
+                                                    ￥18,972.00
                                                 </td>
                                                 <td>
-                                                    ￥27,254.88
+                                                    ￥21,183.84
                                                 </td>
                                                 <td>
                                                     Up to 1,300
@@ -4561,10 +4766,10 @@
                                                     93,000,000
                                                 </td>
                                                 <td>
-                                                    ￥45,666.72
+                                                    ￥34,596.00
                                                 </td>
                                                 <td>
-                                                    ￥50,090.40
+                                                    ￥39,019.68
                                                 </td>
                                                 <td>
                                                     Up to 2,000
@@ -4587,10 +4792,10 @@
                                                     110,000,000
                                                 </td>
                                                 <td>
-                                                    ￥54,014.40
+                                                    ￥40,920.00
                                                 </td>
                                                 <td>
-                                                    ￥62,861.76
+                                                    ￥49,767.36
                                                 </td>
                                                 <td>
                                                     Up to 2,000
@@ -4817,17 +5022,6 @@
                                                 </td>
                                             </tr>
                                         </table>
-                                        <!-- <div class="tags-date">
-                                                    <div class="ms-date">
-                                                        For select regions, an IO unit size of 16 KiB is used to count the billable transactions.  
-                                                        Any billable transactions that exceed the maximum paid transactions per hour listed in the table will not incur additional charges. Please refer to 
-                                                        <a href="https://docs.microsoft.com/zh-cn/azure/virtual-machines/disks-understand-billing#standard-hdd-transactions" style="font-size: 12px; display:contents; 
-                                                        color:#006FC3">
-                                                        Standard HDD documentation for more information
-                                                        </a>
-                                                        .
-                                                    </div>
-                                                </div> -->
 
                                         <div class="ise3">
                                             <p>
@@ -4838,36 +5032,39 @@
                                                 including reads, writes and deletes.
                                             </p>
                                             <p>
-                                                For select regions, an IO unit size of 16 KiB is used to count the
-                                                billable transactions.
-                                                Any billable transactions that exceed the maximum paid transactions
-                                                per hour listed in the table will not incur additional charges.
-                                                Please refer to
-                                                <a
-                                                    href="https://docs.microsoft.com/zh-cn/azure/virtual-machines/disks-understand-billing#standard-hdd-transactions">
-                                                    Standard HDD documentation for more information
+                                                For select regions, an IO unit size of 16 KiB is used to count
+                                                the billable transactions. Any billable transactions that exceed the
+                                                maximum paid
+                                                transactions per hour listed in the table will not incur
+                                                additional
+                                                charges. Please refer to
+                                                <a href="https://docs.microsoft.com/zh-cn/azure/virtual-machines/disks-understand-billing#standard-hdd-transactions"
+                                                    style="float:none;display: inline-block; background: none;font-size: 12px;left: 0;padding:0px;color: #006FC3;margin-right: 0;">
+                                                    Standard HDD documentation
                                                 </a>
-                                                .
+                                                for more information.
                                             </p>
                                         </div>
 
                                         <div class="note3">
                                             <p>
-                                                We charge ￥0.005 per 10,000 billable transactions for Standard HDDs.
+                                                We charge ￥0.005 per 10,000 billable transactions for
+                                                Standard HDDs.
                                                 Any type of operation against the storage is counted as a
                                                 transaction, including reads, writes and deletes.
                                             </p>
                                             <p>
-                                                For select regions, an IO unit size of 16 KiB is used to count the
-                                                billable transactions.
-                                                Any billable transactions that exceed the maximum paid transactions
-                                                per hour listed in the table will not incur additional charges.
-                                                Please refer to
-                                                <a
-                                                    href="https://docs.microsoft.com/zh-cn/azure/virtual-machines/disks-understand-billing#standard-hdd-transactions">
-                                                    Standard HDD documentation for more information
+                                                For select regions, an IO unit size of 16 KiB is used to count
+                                                the billable transactions. Any billable transactions that exceed the
+                                                maximum paid
+                                                transactions per hour listed in the table will not incur
+                                                additional
+                                                charges. Please refer to
+                                                <a href="https://docs.microsoft.com/zh-cn/azure/virtual-machines/disks-understand-billing#standard-hdd-transactions"
+                                                    style="float:none;display: inline-block; background: none;font-size: 12px;left: 0;padding:0px;color: #006FC3;margin-right: 0;">
+                                                    Standard HDD documentation
                                                 </a>
-                                                .
+                                                for more information.
                                             </p>
                                         </div>
 
@@ -4878,442 +5075,8 @@
                                                 transactions, including: reads, writes and deletions.</p>
                                         </div>
 
-
-                                        <!--北二 加密方案-->
-                                        <!-- <div>
-                                                <p>
-                                                        Azure confidential VMs offer a new and enhanced opt-in disk encryption scheme called confidential disk encryption. 
-                                                        This scheme protects all critical partitions of the disk. It also binds disk encryption keys to the virtual 
-                                                        machine's TPM and makes the protected disk content accessible only to the VM. 
-                                                        More information on confidential OS disk encryption can be found here - 
-                                                        <a href = "https://docs.microsoft.com/en-us/azure/confidential-computing/confidential-vm-overview#confidential-os-disk-encryption">
-                                                            Confidential OS Disk Encryption </a>. 
-                                                        This encryption scheme carries a charge in addition to the disk price.
-                                                </p>
-                                                <table cellpadding="0" cellspacing="0" width="100%"  id="managed-disks-encryption-solution-n2">
-                                                    <thead>
-                                                    <tr>
-                                                        <th>
-                                                        </th>
-                                                        <th>
-                                                            Redundancy
-                                                        </th>
-                                                        <th>
-                                                            Price per GiB per Month
-                                                        </th>
-                                                    </tr>
-                                                    </thead>
-                                                    <tbody>
-                                                    <tr>
-                                                        <td>
-                                                            Standard HDD Managed Disks
-                                                        </td>
-                                                        <th>
-                                                            LRS
-                                                        </th>
-                                                        <th>
-                                                            ￥0.000102
-                                                        </th>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Standard HDD Managed Disks
-                                                        </td>
-                                                        <th>
-                                                            ZRS
-                                                        </th>
-                                                        <th>
-                                                            N/A
-                                                        </th>
-                                                    </tr>
-                                                    </tbody>
-                                                </table>
-                                            </div> -->
-
-                                        <!-- Ultra Disk Begin -->
-                                        <!-- <div class="scroll-table" style="display: block;"></div> -->
                                         <br />
 
-                                        <div class="scroll-table" style="display: block;">
-                                            <h3>
-                                                Ultra Disk
-                                            </h3>
-                                            <p>
-                                                Ultra Disk is our next generation high performance Solid State
-                                                Drive (SSD) with configurable performance attributes
-                                                that provides the lowest latency and consistent high
-                                                IOPS/throughput. Ultra Disk offers unprecedented and extremely
-                                                scalable performance with sub-millisecond latency. As a customer
-                                                you can start small on IOPS and throughput and adjust
-                                                your performance as your workload becomes more IO intensive.
-                                            </p>
-                                            <p>
-                                                The total cost of Ultra Disk depends on the size of the disk and
-                                                its performance configuration and will be affected by
-                                                the number of disks.
-                                            </p>
-
-                                            <div class="isn3">
-                                                <h4>
-                                                    Snapshots
-                                                </h4>
-                                                <p>
-                                                    You can store incremental snapshots for Premium SSD v2 only
-                                                    on Standard storage. They are charged at ￥0.3/GB per month
-                                                    for Standard LRS snapshot option
-                                                    of the storage occupied by the delta changes since the last
-                                                    snapshot. For example, you are using a managed disk with
-                                                    provisioned size of 128 GB and a used size of 10 GB.
-                                                    The first incremental snapshot is billed only for the used
-                                                    size of 10 GB. Before you create the second snapshot, 20 GB
-                                                    of data is added to the disk. Now, the second
-                                                    incremental snapshot is billed for only 20 GB.
-                                                </p>
-                                                <p>
-                                                    When creating an instant access incremental snapshots from a
-                                                    Premium SSD v2 disk, two charges apply:
-                                                </p>
-                                                <ol>
-                                                    <li>
-                                                        Storage Charge: You are billed only for the additional
-                                                        storage consumed by the snapshot.
-                                                    </li>
-                                                    <li>
-                                                        Restore Charge: A one-time restore fee is charged each time
-                                                        you restore a disk from an instant access incremental
-                                                        snapshot. This fee is calculated based on the provisioned
-                                                        capacity of the disk at the time of restoration.
-                                                    </li>
-                                                </ol>
-                                                <p>
-                                                    For more information, see
-                                                    <a
-                                                        href="https://docs.microsoft.com/en-us/azure/virtual-machines/disks-instant-access-snapshots?tabs=azure-cli%2Cazure-cli-snapshot-state">
-                                                        here
-                                                    </a>.
-                                                </p>
-                                                <p>
-                                                    As part of a limited-time offering, you are not charged for the
-                                                    additional storage consumed by instant access incremental
-                                                    snapshots through January 2027.
-                                                </p>
-                                            </div>
-
-                                            <table cellpadding="0" cellspacing="0"
-                                                id="managed-disks-ultra-disk-snapshots-north-china3" width="100%">
-                                                <thead>
-                                                    <tr>
-                                                        <th>
-                                                            <strong>Instant Access Charges</strong>
-                                                        </th>
-                                                        <th>
-                                                            <strong>Price</strong>
-                                                        </th>
-                                                    </tr>
-                                                </thead>
-                                                <tbody>
-                                                    <tr>
-                                                        <td>
-                                                            Storage Charge
-                                                        </td>
-                                                        <th>
-                                                            ￥0.00164 per GB/hour
-                                                        </th>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Restore Operation Charge
-                                                        </td>
-                                                        <th>
-                                                            ￥4.07 per provisioned TiB per disk restore
-                                                        </th>
-                                                    </tr>
-                                                </tbody>
-                                            </table>
-
-                                            <p>
-                                                Ultra Disk is available in different sizes that provide a
-                                                configurable range of input/output operations per sec
-                                                (IOPS), and a configurable range of throughput (MB/s), and is
-                                                billed on an hourly rate. You choose the option that
-                                                best meets your required storage size, IOPS, and throughput.
-                                                Ultra Disk only supports locally redundant storage (LRS).
-                                                Please refer to
-                                                <a href="https://docs.azure.cn/en-us/storage/common/storage-redundancy">
-                                                    Azure Storage replication page
-                                                </a>
-                                                for more details on redundancy options.
-                                            </p>
-                                            <p>
-                                                The following table summarizes the different configurations
-                                                supported for different disk sizes:
-                                            </p>
-                                            <table cellpadding="0" cellspacing="0"
-                                                id="managed-disks-ultra-disk-north-china3" width="100%">
-                                                <thead>
-                                                    <tr>
-                                                        <th>
-                                                            <strong>Disk Size (GiB)</strong>
-
-                                                        </th>
-                                                        <th>
-                                                            <strong>4</strong>
-                                                        </th>
-                                                        <th>
-                                                            <strong>8</strong>
-                                                        </th>
-                                                        <th>
-                                                            <strong>16</strong>
-                                                        </th>
-                                                        <th>
-                                                            <strong>32</strong>
-                                                        </th>
-                                                        <th>
-                                                            <strong>64</strong>
-                                                        </th>
-                                                        <th>
-                                                            <strong>128</strong>
-                                                        </th>
-                                                        <th>
-                                                            <strong>256</strong>
-                                                        </th>
-                                                        <th>
-                                                            <strong>512</strong>
-                                                        </th>
-                                                        <th>
-                                                            <strong>1,024-65,536 (in increments of 1 TiB)</strong>
-                                                        </th>
-                                                    </tr>
-                                                </thead>
-                                                <tbody>
-                                                    <tr>
-                                                        <td>
-                                                            Max IOPs
-                                                        </td>
-                                                        <td align="Center">
-                                                            1,200
-                                                        </td>
-                                                        <td align="Center">
-                                                            2,400
-                                                        </td>
-                                                        <td align="Center">
-                                                            4,800
-                                                        </td>
-                                                        <td align="Center">
-                                                            9,600
-                                                        </td>
-                                                        <td align="Center">
-                                                            19,200
-                                                        </td>
-                                                        <td align="Center">
-                                                            38,400
-                                                        </td>
-                                                        <td align="Center">
-                                                            76,800
-                                                        </td>
-                                                        <td align="Center">
-                                                            153,600
-                                                        </td>
-                                                        <td align="Center">
-                                                            160000
-                                                        </td>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Max Throughput (MB/s)
-                                                        </td>
-                                                        <td align="Center">
-                                                            300
-                                                        </td>
-                                                        <td align="Center">
-                                                            600
-                                                        </td>
-                                                        <td align="Center">
-                                                            1,200
-                                                        </td>
-                                                        <td align="Center">
-                                                            2,400
-                                                        </td>
-                                                        <td align="Center">
-                                                            4,000
-                                                        </td>
-                                                        <td align="Center">
-                                                            4,000
-                                                        </td>
-                                                        <td align="Center">
-                                                            4,000
-                                                        </td>
-                                                        <td align="Center">
-                                                            4,000
-                                                        </td>
-                                                        <td align="Center">
-                                                            4000
-                                                        </td>
-                                                    </tr>
-                                                </tbody>
-                                            </table>
-                                            <div class="tags-date">
-                                                <div class="ms-date">
-                                                    <sup>
-                                                        *
-                                                    </sup>
-                                                    Please refer to the Ultra Disk
-                                                    <a href="https://docs.microsoft.com/en-us/azure/virtual-machines/disks-types#ultra-ssd-preview"
-                                                        style="float:none;display: inline-block; background: none;font-size: 12px;left: 0;padding:0px;color: #006FC3;margin-right: 0;">
-                                                        documentation page
-                                                    </a>
-                                                    for the full details on how to configure the disks.
-                                                </div>
-                                            </div>
-                                            <!-- <div class="scroll-table" style="display: block;"></div>                                                 -->
-                                            <table cellpadding="0" cellspacing="0"
-                                                id="managed-disks-ultra-disk-north-china3-config" width="100%">
-                                                <thead>
-                                                    <tr>
-                                                        <th align="left">
-                                                            <strong>
-                                                                Ultra Disk Configuration
-                                                            </strong>
-                                                        </th>
-                                                        <th align="left">
-                                                            <strong>
-                                                                Unit
-                                                            </strong>
-                                                        </th>
-                                                        <th align="left">
-                                                            <strong>
-                                                                Hourly Price
-                                                            </strong>
-                                                        </th>
-                                                        <th align="left">
-                                                            <strong>
-                                                                Monthly Price
-                                                            </strong>
-                                                            <sup>
-                                                                **
-                                                            </sup>
-                                                        </th>
-                                                    </tr>
-                                                </thead>
-                                                <tbody>
-                                                    <tr>
-                                                        <td>
-                                                            Disk Capacity (GiB)
-                                                        </td>
-                                                        <td>
-                                                            GiB
-                                                        </td>
-                                                        <td>
-                                                            ￥0.00167
-                                                        </td>
-                                                        <td>
-                                                            ￥1.242
-                                                        </td>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Provisioned IOPS
-                                                        </td>
-                                                        <td>
-                                                            IOPS
-                                                        </td>
-                                                        <td>
-                                                            ￥0.000692
-                                                        </td>
-                                                        <td>
-                                                            ￥0.515
-                                                        </td>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Provisioned Throughput (MB/s)
-                                                        </td>
-                                                        <td>
-                                                            MBps
-                                                        </td>
-                                                        <td>
-                                                            ￥0.004874
-                                                        </td>
-                                                        <td>
-                                                            ￥3.626
-                                                        </td>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>
-                                                            Provisioned vcpu reservation charge
-                                                            <sup>
-                                                                *
-                                                            </sup>
-                                                        </td>
-                                                        <td>
-                                                            vCPU
-                                                        </td>
-                                                        <td>
-                                                            ￥0.06106
-                                                        </td>
-                                                        <td>
-                                                            ￥45.428
-                                                        </td>
-                                                    </tr>
-                                                </tbody>
-                                            </table>
-                                            <div class="tags-date">
-                                                <div class="ms-date">
-                                                    <sup>
-                                                        *
-                                                    </sup>
-                                                    This reservation charge is only imposed if you enable Ultra
-                                                    Disk compatibility on the VM without attaching an
-                                                    Ultra Disk.
-                                                </div>
-                                                <br />
-                                                <div class="ms-date">
-                                                    <sup>
-                                                        **
-                                                    </sup>
-                                                    Price is based on 744 hours per month.
-                                                </div>
-                                            </div>
-                                            <p>
-                                                Ultra Disk is billed based on the provisioned size, provisioned
-                                                IOPS and provisioned throughput. Azure maps the
-                                                provisioned size (rounded up) to the nearest disk size offer.
-                                                Each disk is billed accordingly on an hourly basis. For
-                                                example, if you provisioned a 200 GiB Ultra Disk, with 20,000
-                                                IOPS and 1,000 MB/second and deleted it after 20 hours,
-                                                it will map to the disk size offer of 256 GiB and you'll be
-                                                billed for the 256 GiB, 20,000 IOPS and 1,000 MB/second
-                                                for 20 hours. This is regardless of the amount of actual data
-                                                and number of IOs written to the disk.
-                                            </p>
-                                            <p>
-                                                There is no charge per mount for shared Ultra Disks. You are
-                                                charged for the capacity and total IOPS and throughput on
-                                                the disk. For more details, refer to the
-                                                <a href="https://docs.azure.cn/en-us/virtual-machines/disks-shared">
-                                                    shared disk documentation
-                                                </a>
-                                                .
-                                            </p>
-                                            <p>
-                                                Ultra Disk only supports locally redundant storage (LRS). Please
-                                                refer to
-                                                <a href="https://docs.azure.cn/en-us/storage/common/storage-redundancy">
-                                                    Azure Storage replication page
-                                                </a>
-                                                for more details on redundancy options.
-                                            </p>
-                                            <!-- Ultra Disk End -->
-                                            <p>
-                                                Managed disks are only available for Locally Redundant Storage
-                                                (LRS). Please refer to
-                                                <a href="https://docs.azure.cn/en-us/storage/common/storage-redundancy">
-                                                    Azure Storage replication page
-                                                </a>
-                                                for more
-                                                details on redundancy options.
-                                            </p>
-                                        </div>
                                         <h4>
                                             Locally Redundant Storage (LRS)
                                         </h4>
@@ -5360,7 +5123,8 @@
                                             </a>
                                             <section>
                                                 <p>
-                                                    The allocated disks are charged at the same rate, irrespective
+                                                    The allocated disks are charged at the same rate,
+                                                    irrespective
                                                     of
                                                     the disk space used.
                                                 </p>
@@ -5378,7 +5142,8 @@
                                             </a>
                                             <section>
                                                 <p>
-                                                    The charge uses the monthly pricing according to the hours and
+                                                    The charge uses the monthly pricing according to the hours
+                                                    and
                                                     proportional cost.
                                                 </p>
                                             </section>
@@ -5402,12 +5167,14 @@
                             <p>
                                 We guarantee that we can successfully process data reading requests from an
                                 Read-access Redundant Storage (RA-GRS)
-                                account at least 99.99% of the time (99.9% for the Cool Access Tier), provided that
+                                account at least 99.99% of the time (99.9% for the Cool Access Tier), provided
+                                that
                                 we will retry in the secondary
                                 zone from the data writing failure from the primary zone.
                             </p>
                             <p>
-                                We guarantee that we can successfully process data reading from Locally redundant
+                                We guarantee that we can successfully process data reading from Locally
+                                redundant
                                 storage (LRS) and Geo Redundant
                                 Storage (GRS) accounts at least 99.9% of the time (99% for the Cool Access Tier)
                             </p>
@@ -5429,9 +5196,11 @@
                             <p>
                                 The Managed Disk itself doesn’t provide a Service Level Agreement with financial
                                 support. The availability of a
-                                Managed Disk depends on the Service Level Agreement governing the basic storage used
+                                Managed Disk depends on the Service Level Agreement governing the basic storage
+                                used
                                 and the Virtual Machine it’s
-                                attached to. To learn more about the details of the Service Level Agreement of the
+                                attached to. To learn more about the details of the Service Level Agreement of
+                                the
                                 Managed Disk, please visit the
                                 <a href="/en-us/support/sla/managed-disks/">
                                     Managed

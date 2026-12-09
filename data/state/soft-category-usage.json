@@ -2054,7 +2054,6 @@
             "job-computation-memory-eadsv5",
             "databricks-data-memory-eadsv5",
             "databricks-General-all-NCas_T4_v3",
-            "databricks-General-all-Nvads_A10_v5",
             "databricks-data-NCas_T4_v3",
             "databricks-light-job-computation-NCas_T4_v3",
             "databricks-Compute-Photon-NCas_T4_v3",
@@ -2072,7 +2071,6 @@
             "job-computation-memory-eadsv5",
             "databricks-data-memory-eadsv5",
             "databricks-General-all-NCas_T4_v3",
-            "databricks-General-all-Nvads_A10_v5",
             "databricks-data-NCas_T4_v3",
             "databricks-light-job-computation-NCas_T4_v3",
             "databricks-Compute-Photon-NCas_T4_v3",
@@ -2107,7 +2105,6 @@
             "job-computation-memory-eadsv5",
             "databricks-data-memory-eadsv5",
             "databricks-General-all-NCas_T4_v3",
-            "databricks-General-all-Nvads_A10_v5",
             "databricks-data-NCas_T4_v3",
             "databricks-light-job-computation-NCas_T4_v3",
             "databricks-Compute-Photon-NCas_T4_v3",
@@ -2125,7 +2122,6 @@
             "job-computation-memory-eadsv5",
             "databricks-data-memory-eadsv5",
             "databricks-General-all-NCas_T4_v3",
-            "databricks-General-all-Nvads_A10_v5",
             "databricks-data-NCas_T4_v3",
             "databricks-light-job-computation-NCas_T4_v3",
             "databricks-Compute-Photon-NCas_T4_v3",
@@ -4972,7 +4968,8 @@
             "elastic_1-4_Point_N3",
             "elastic_1-4_Long_N3",
             "Elastic_Database_NE3_7",
-            "zone-redundant-Elastic_1-1-zone3"
+            "zone-redundant-Elastic_1-1-zone3",
+            "sqldb-elastic-vcore-hyperscale-gen5-E3"
           ]
         },
         {
@@ -5026,7 +5023,8 @@
             "elastic_1-3_Long_N3",
             "Elastic_Database_NE4",
             "elastic_1-4_Point_N3",
-            "elastic_1-4_Long_N3"
+            "elastic_1-4_Long_N3",
+            "sqldb-elastic-vcore-hyperscale-gen5"
           ]
         },
         {
@@ -5096,7 +5094,8 @@
             "elastic_1-4_Long_N3",
             "elastic_1-4_Point_N3",
             "Elastic_Database_NE3_7",
-            "zone-redundant-Elastic_1-1-zone3"
+            "zone-redundant-Elastic_1-1-zone3",
+            "sqldb-elastic-vcore-hyperscale-gen5-E3"
           ]
         },
         {
@@ -5150,7 +5149,8 @@
             "elastic_1-3_Long_E3",
             "Elastic_Database_NE4",
             "elastic_1-4_Point_E3",
-            "elastic_1-4_Long_E3"
+            "elastic_1-4_Long_E3",
+            "sqldb-elastic-vcore-hyperscale-gen5-E3"
           ]
         },
         {
@@ -5158,6 +5158,7 @@
           "region": "east-china2",
           "row_present": true,
           "table_ids": [
+            "sqldb-single-vcore-hyperscale-gen5_E3",
             "sqldb-elastic-vcore-general-purpose-gen4",
             "single_1-1_Point_N3",
             "single_1-1_Point_N3_a",
@@ -5241,6 +5242,7 @@
           "region": "east-china3",
           "row_present": true,
           "table_ids": [
+            "sqldb-single-vcore-hyperscale-gen5",
             "sqldb-elastic-vcore-general-purpose-gen4",
             "single_1-1_Point_E3",
             "single_1-1_Long_E3",
@@ -5307,6 +5309,7 @@
           "region": "north-china2",
           "row_present": true,
           "table_ids": [
+            "sqldb-single-vcore-hyperscale-gen5_E3",
             "sqldb-elastic-vcore-general-purpose-gen4",
             "single_1-1_Point_N3",
             "single_1-1_Point_N3_a",
@@ -5389,6 +5392,7 @@
           "region": "north-china3",
           "row_present": true,
           "table_ids": [
+            "sqldb-single-vcore-hyperscale-gen5_E3",
             "sqldb-elastic-vcore-general-purpose-gen4",
             "single_1-1_Point_E3",
             "single_1-1_Point_E3_a",
@@ -5522,7 +5526,8 @@
             "elastic_1-4_Point_N3",
             "elastic_1-4_Long_N3",
             "Elastic_Database_NE3_7",
-            "zone-redundant-Elastic_1-1-zone3"
+            "zone-redundant-Elastic_1-1-zone3",
+            "sqldb-elastic-vcore-hyperscale-gen5-E3"
           ]
         },
         {
@@ -5576,7 +5581,8 @@
             "elastic_1-3_Long_N3",
             "Elastic_Database_NE4",
             "elastic_1-4_Point_N3",
-            "elastic_1-4_Long_N3"
+            "elastic_1-4_Long_N3",
+            "sqldb-elastic-vcore-hyperscale-gen5"
           ]
         },
         {
@@ -5646,7 +5652,8 @@
             "elastic_1-4_Long_N3",
             "elastic_1-4_Point_N3",
             "Elastic_Database_NE3_7",
-            "zone-redundant-Elastic_1-1-zone3"
+            "zone-redundant-Elastic_1-1-zone3",
+            "sqldb-elastic-vcore-hyperscale-gen5-E3"
           ]
         },
         {
@@ -5700,7 +5707,8 @@
             "elastic_1-3_Long_E3",
             "Elastic_Database_NE4",
             "elastic_1-4_Point_E3",
-            "elastic_1-4_Long_E3"
+            "elastic_1-4_Long_E3",
+            "sqldb-elastic-vcore-hyperscale-gen5-E3"
           ]
         },
         {
@@ -5708,6 +5716,7 @@
           "region": "east-china2",
           "row_present": true,
           "table_ids": [
+            "sqldb-single-vcore-hyperscale-gen5_E3",
             "sqldb-elastic-vcore-general-purpose-gen4",
             "single_1-1_Point_N3",
             "single_1-1_Point_N3_a",
@@ -5791,6 +5800,7 @@
           "region": "east-china3",
           "row_present": true,
           "table_ids": [
+            "sqldb-single-vcore-hyperscale-gen5",
             "sqldb-elastic-vcore-general-purpose-gen4",
             "single_1-1_Point_E3",
             "single_1-1_Long_E3",
@@ -5857,6 +5867,7 @@
           "region": "north-china2",
           "row_present": true,
           "table_ids": [
+            "sqldb-single-vcore-hyperscale-gen5_E3",
             "sqldb-elastic-vcore-general-purpose-gen4",
             "single_1-1_Point_N3",
             "single_1-1_Point_N3_a",
@@ -5939,6 +5950,7 @@
           "region": "north-china3",
           "row_present": true,
           "table_ids": [
+            "sqldb-single-vcore-hyperscale-gen5_E3",
             "sqldb-elastic-vcore-general-purpose-gen4",
             "single_1-1_Point_E3",
             "single_1-1_Point_E3_a",
@@ -6099,8 +6111,8 @@
             "managed-disks-standard-ssd",
             "managed-disks-standard-ssd-region3",
             "managed-disks-standard-ssd-ZRS",
-            "managed-disks-standard-hhd",
             "managed-disks-standard-hhd-E1N1",
+            "managed-disks-standard-hhd",
             "managed-disks-premium-ssd-snapshot-east3",
             "managed-disks-standard-ssd-snapshot-east3",
             "managed-disks-standard-hhd-snapshot-east3",
@@ -6203,8 +6215,8 @@
             "managed-disks-standard-ssd",
             "managed-disks-standard-ssd-region3",
             "managed-disks-standard-ssd-ZRS",
-            "managed-disks-standard-hhd",
             "managed-disks-standard-hhd-E1N1",
+            "managed-disks-standard-hhd",
             "managed-disks-premium-ssd-snapshot-east3",
             "managed-disks-standard-ssd-snapshot-east3",
             "managed-disks-standard-hhd-snapshot-east3",
@@ -11037,7 +11049,8 @@
             "vm-table1-ddv5-dsen2",
             "vm-table1-1-7",
             "vm-table1-edv5-s",
-            "vm-table1-Dasv4-Windows-N3"
+            "vm-table1-Dasv4-Windows-N3",
+            "vm-table1-1-3-north3"
           ]
         },
         {
@@ -13273,7 +13286,8 @@
             "vm-table1-ddv5-dsen2",
             "vm-table1-1-7",
             "vm-table1-edv5-s",
-            "vm-table1-Dasv4-Windows-N3"
+            "vm-table1-Dasv4-Windows-N3",
+            "vm-table1-1-3-north3"
           ]
         },
         {

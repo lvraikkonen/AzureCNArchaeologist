@@ -135,6 +135,17 @@ def locate_pricing_source(
             regions={option["value"] for option in region_control["options"]},
             rules=region_content_rules,
         )
+        _independent_check_description_tables(
+            source_body,
+            class_names=description_rules,
+            covered_table_ids={
+                table_id
+                for option in region_control["options"]
+                for table_id in _config_row(
+                    config_rows, software, option["value"]
+                )
+            },
+        )
         groups: list[dict[str, Any]] = []
         for region in region_control["options"]:
             excluded = _config_row(config_rows, software, region["value"])
@@ -1557,10 +1568,24 @@ def _independent_description_rules(
         ]
         if not nodes:
             raise IndependentSourceError(f"区域说明 class {name!r} 没有匹配 div。")
-        if any(node.find("table") is not None for node in nodes):
-            raise IndependentSourceError(f"区域说明 class {name!r} 包含表格。")
         result[name] = tuple(visible)
     return result
+
+
+def _independent_check_description_tables(
+    body: Tag, *, class_names: Any, covered_table_ids: set[str]
+) -> None:
+    for name in class_names:
+        for node in body.find_all("div"):
+            if name not in node.get("class", []):
+                continue
+            for table in node.find_all("table"):
+                table_id = table.get("id")
+                if not table_id or table_id not in covered_table_ids:
+                    raise IndependentSourceError(
+                        f"区域说明 class {name!r} 包含未受 soft-category "
+                        f"管控的表格 {table_id!r}。"
+                    )
 
 
 def _independently_reveal_tables(fragment: Tag) -> None:

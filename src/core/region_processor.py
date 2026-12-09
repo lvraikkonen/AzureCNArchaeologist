@@ -104,9 +104,22 @@ class RegionProcessor:
                 "region_content_rules", []
             ),
         )
+        exclusions_by_region = {
+            region: self.rules.excluded_table_ids(software, region)
+            for region in regions
+        }
+        _validate_description_tables(
+            pricing_body,
+            class_names=content_rules,
+            covered_table_ids={
+                table_id
+                for exclusions in exclusions_by_region.values()
+                for table_id in exclusions
+            },
+        )
         result: dict[str, str] = {}
         for region in regions:
-            exclusions = self.rules.excluded_table_ids(software, region)
+            exclusions = exclusions_by_region[region]
             content = project_fragment_for_region(
                 pricing_body,
                 source_scope=pricing_root,
@@ -186,12 +199,27 @@ def _description_rules(
         nodes = body.find_all("div", class_=class_name)
         if not nodes:
             raise RegionProjectionError(f"区域说明 class {class_name!r} 没有匹配 div。")
-        if any(node.find("table") is not None for node in nodes):
-            raise RegionProjectionError(
-                f"区域说明 class {class_name!r} 包含表格；表格必须由 soft-category 筛选。"
-            )
         result[class_name] = visible
     return result
+
+
+def _validate_description_tables(
+    body: Tag,
+    *,
+    class_names: Any,
+    covered_table_ids: set[str],
+) -> None:
+    """Tables inside region descriptions must be governed by soft-category."""
+
+    for class_name in class_names:
+        for node in body.find_all("div", class_=class_name):
+            for table in node.find_all("table"):
+                table_id = table.get("id")
+                if not table_id or table_id not in covered_table_ids:
+                    raise RegionProjectionError(
+                        f"区域说明 class {class_name!r} 包含表格 {table_id!r}；"
+                        "表格必须由 soft-category 筛选。"
+                    )
 
 
 def _project_region_descriptions(

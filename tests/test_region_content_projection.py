@@ -12,11 +12,13 @@ from src.core.region_processor import (
     RegionProcessor,
     RegionProjectionError,
     _description_rules,
+    _validate_description_tables,
     project_fragment_for_region,
 )
 from src.machine_checks.independent_source import (
     IndependentSourceError,
     _build_independent_fragment_index,
+    _independent_check_description_tables,
     _independent_description_rules,
     _project_independent_fragment_index,
     _project_one,
@@ -127,7 +129,6 @@ def test_catalog_rejects_rules_on_a_strategy_that_cannot_apply_them(project_buil
     [
         ('<div><p>No matching div</p></div>', ["north-china3"]),
         ('<div><div class="isn3">Note</div></div>', ["unknown-region"]),
-        ('<div><div class="isn3"><table></table></div></div>', ["north-china3"]),
     ],
 )
 def test_description_rules_fail_closed_on_source_drift(body_html, visible):
@@ -137,6 +138,28 @@ def test_description_rules_fail_closed_on_source_drift(body_html, visible):
         _description_rules(body, regions=["north-china3"], rules=rules)
     with pytest.raises(IndependentSourceError):
         _independent_description_rules(body, regions={"north-china3"}, rules=rules)
+
+
+@pytest.mark.parametrize(
+    ("covered", "ok"), [({"t1"}, True), (set(), False)]
+)
+def test_description_tables_must_be_governed_by_soft_category(covered, ok):
+    body = BeautifulSoup(
+        '<div><div class="isn3"><table id="t1"></table></div></div>',
+        "html.parser",
+    ).div
+    for check, error in (
+        (_validate_description_tables, RegionProjectionError),
+        (_independent_check_description_tables, IndependentSourceError),
+    ):
+        call = lambda: check(
+            body, class_names=["isn3"], covered_table_ids=covered
+        )
+        if ok:
+            call()
+        else:
+            with pytest.raises(error):
+                call()
 
 
 @pytest.mark.parametrize("enabled", [False, True])
