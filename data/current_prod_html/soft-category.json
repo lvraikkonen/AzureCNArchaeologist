@@ -906,7 +906,8 @@
       "#vm-table1-ddv5-dsen2",
       "#vm-table1-1-7",
       "#vm-table1-edv5-s",
-      "#vm-table1-Dasv4-Windows-N3"
+      "#vm-table1-Dasv4-Windows-N3",
+      "#vm-table1-1-3-north3"
     ]
   },
   {
@@ -4268,6 +4269,7 @@
       "#Elastic_Hyperscale_Gen5_24_N3",
       "#Elastic_Hyperscale_Gen5_24_E3",
       "#sqldb-elastic-vcore-hyperscale-gen5",
+      "#sqldb-elastic-vcore-hyperscale-gen5-E3",
       "#sqldb-single-vcore-hyperscale-gen5",
       "#Elastic_database_N3_2_a",
       "#Elastic_1-1_Long_N3_a",
@@ -4342,6 +4344,7 @@
       "#Elastic_Hyperscale_Gen5_24_N3",
       "#Elastic_Hyperscale_Gen5_24_E3",
       "#sqldb-elastic-vcore-hyperscale-gen5",
+      "#sqldb-elastic-vcore-hyperscale-gen5-E3",
       "#sqldb-single-vcore-hyperscale-gen5",
       "#Elastic_database_N3_2_a",
       "#Elastic_1-1_Long_N3_a",
@@ -4360,7 +4363,7 @@
       "#sqldb-single-vcore-general-purpose-gen5",
       "#sqldb-single-vcore-general-purpose-gen5_a",
       "#sqldb-single-vcore-business-critical-gen5",
-      "#sqldb-single-vcore-hyperscale-gen5",
+      "#sqldb-single-vcore-hyperscale-gen5_E3",
       "#sqldb-single-vcore-serverless-compute-gen5",
       "#sqldb-single-vcore-serverless-compute-gen5_a",
       "#single_1-1_Point_N3",
@@ -4434,7 +4437,6 @@
       "#Single_database_NE3_15-t",
       "#single_1-4_Long_N3-t",
       "#Single_3_Dtu_Premium_N3-t",
-      "#sqldb-elastic-vcore-hyperscale-gen5",
       "#zone-redundant_1-1-zone3"
     ]
   },
@@ -4445,7 +4447,7 @@
       "#sqldb-single-vcore-general-purpose-gen5",
       "#sqldb-single-vcore-general-purpose-gen5_a",
       "#sqldb-single-vcore-business-critical-gen5",
-      "#sqldb-single-vcore-hyperscale-gen5",
+      "#sqldb-single-vcore-hyperscale-gen5_E3",
       "#sqldb-single-vcore-serverless-compute-gen5",
       "#sqldb-single-vcore-serverless-compute-gen5_a",
       "#single_1-1_Point_N3",
@@ -4519,7 +4521,6 @@
       "#Standard-series-primary-n3_a",
       "#Standard-series-preview-storage-n3",
       "#Standard-series-preview-storage-n3_a",
-      "#sqldb-elastic-vcore-hyperscale-gen5",
       "#Single_database_NE3_2_1_a",
       "#Single_database_NE3_5",
       "#Single_database_NE3_2_a",
@@ -4654,7 +4655,8 @@
       "#elastic_1-4_Point_N3",
       "#elastic_1-4_Long_N3",
       "#Elastic_Database_NE3_7",
-      "#zone-redundant-Elastic_1-1-zone3"
+      "#zone-redundant-Elastic_1-1-zone3",
+      "#sqldb-elastic-vcore-hyperscale-gen5-E3"
     ]
   },
   {
@@ -4724,13 +4726,15 @@
       "#elastic_1-4_Long_N3",
       "#elastic_1-4_Point_N3",
       "#Elastic_Database_NE3_7",
-      "#zone-redundant-Elastic_1-1-zone3"
+      "#zone-redundant-Elastic_1-1-zone3",
+      "#sqldb-elastic-vcore-hyperscale-gen5-E3"
     ]
   },
   {
     "os": "Single database",
     "region": "east-china2",
     "tableIDs": [
+      "#sqldb-single-vcore-hyperscale-gen5_E3",
       "#sqldb-elastic-vcore-general-purpose-gen4",
       "#single_1-1_Point_N3",
       "#single_1-1_Point_N3_a",
@@ -4813,6 +4817,7 @@
     "os": "Single database",
     "region": "north-china2",
     "tableIDs": [
+      "#sqldb-single-vcore-hyperscale-gen5_E3",
       "#sqldb-elastic-vcore-general-purpose-gen4",
       "#single_1-1_Point_N3",
       "#single_1-1_Point_N3_a",
@@ -5012,7 +5017,8 @@
       "#elastic_1-3_Long_N3",
       "#Elastic_Database_NE4",
       "#elastic_1-4_Point_N3",
-      "#elastic_1-4_Long_N3"
+      "#elastic_1-4_Long_N3",
+      "#sqldb-elastic-vcore-hyperscale-gen5"
     ]
   },
   {
@@ -5065,13 +5071,15 @@
       "#elastic_1-3_Long_E3",
       "#Elastic_Database_NE4",
       "#elastic_1-4_Point_E3",
-      "#elastic_1-4_Long_E3"
+      "#elastic_1-4_Long_E3",
+      "#sqldb-elastic-vcore-hyperscale-gen5-E3"
     ]
   },
   {
     "os": "Single database",
     "region": "east-china3",
     "tableIDs": [
+      "#sqldb-single-vcore-hyperscale-gen5",
       "#sqldb-elastic-vcore-general-purpose-gen4",
       "#single_1-1_Point_E3",
       "#single_1-1_Long_E3",
@@ -5137,6 +5145,7 @@
     "os": "Single database",
     "region": "north-china3",
     "tableIDs": [
+      "#sqldb-single-vcore-hyperscale-gen5_E3",
       "#sqldb-elastic-vcore-general-purpose-gen4",
       "#single_1-1_Point_E3",
       "#single_1-1_Point_E3_a",
@@ -5663,8 +5672,8 @@
       "#managed-disks-standard-ssd",
       "#managed-disks-standard-ssd-region3",
       "#managed-disks-standard-ssd-ZRS",
-      "#managed-disks-standard-hhd",
       "#managed-disks-standard-hhd-E1N1",
+      "#managed-disks-standard-hhd",
       "#managed-disks-premium-ssd-snapshot-east3",
       "#managed-disks-standard-ssd-snapshot-east3",
       "#managed-disks-standard-hhd-snapshot-east3",
@@ -7877,7 +7886,6 @@
       "#databricks-data-memory-eadsv5",
       "#databricks-data-NCas_T4_v3",
       "#databricks-General-all-NCas_T4_v3",
-      "#databricks-General-all-Nvads_A10_v5",
       "#databricks-Compute-Photon-NCas_T4_v3",
       "#databricks-Compute-Photon-Job-NCas_T4_v3"
     ]
@@ -7947,7 +7955,6 @@
       "#databricks-data-memory-eadsv5",
       "#databricks-data-NCas_T4_v3",
       "#databricks-General-all-NCas_T4_v3",
-      "#databricks-General-all-Nvads_A10_v5",
       "#databricks-Compute-Photon-NCas_T4_v3",
       "#databricks-Compute-Photon-Job-NCas_T4_v3",
       "#databricks-data-serverless-SQL-n3"
@@ -7961,7 +7968,6 @@
       "#job-computation-memory-eadsv5",
       "#databricks-data-memory-eadsv5",
       "#databricks-General-all-NCas_T4_v3",
-      "#databricks-General-all-Nvads_A10_v5",
       "#databricks-data-NCas_T4_v3",
       "#databricks-light-job-computation-NCas_T4_v3",
       "#databricks-Compute-Photon-NCas_T4_v3",
@@ -7978,7 +7984,6 @@
       "#job-computation-memory-eadsv5",
       "#databricks-data-memory-eadsv5",
       "#databricks-General-all-NCas_T4_v3",
-      "#databricks-General-all-Nvads_A10_v5",
       "#databricks-data-NCas_T4_v3",
       "#databricks-light-job-computation-NCas_T4_v3",
       "#databricks-Compute-Photon-NCas_T4_v3",
@@ -8718,6 +8723,38 @@
     "os":"notification-hubs",
      "region":"east-china",
      "tableIDs":[
+    ]
+  },
+  {
+    "os":"ExpressRoute",
+    "region":"east-china3",
+    "tableIDs":[
+      "#expressroute-metered-prices",
+      "#expressroute-unlimited-prices"
+    ]
+  },
+  {
+    "os":"ExpressRoute",
+    "region":"north-china3",
+    "tableIDs":[
+      "#expressroute-metered-prices",
+      "#expressroute-unlimited-prices"
+    ]
+  },
+  {
+    "os":"ExpressRoute",
+    "region":"east-china2",
+    "tableIDs":[
+      "#expressroute-metered-prices",
+      "#expressroute-unlimited-prices"
+    ]
+  },
+  {
+    "os":"ExpressRoute",
+    "region":"north-china2",
+    "tableIDs":[
+      "#expressroute-metered-prices",
+      "#expressroute-unlimited-prices"
     ]
   }
 ]
