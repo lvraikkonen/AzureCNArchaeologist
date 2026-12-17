@@ -7526,6 +7526,7 @@
       "#postgresql-flexible-general-ddsv5",
       "#postgresql-flexible-memory-edsv5",
       "#postgresql-flexible-general-storage",
+      "#postgresql-flexible-general-storage-N3",
       "#postgresql-flexible-general-backstorage",
       "#postgresql-flexible-memory-esv3",
       "#postgresql-flexible-memory-storage",
@@ -7535,10 +7536,12 @@
       "#Azure_PostgreSQL_Database_Extended_Support_E2N2N3",
       "#postgresql-flexible-burstable-storage-E2N2",
       "#postgresql-flexible-burstable-backstorage-E2N2",
+      "#postgresql-flexible-burstable-storage-N3",
       "#postgresql-flexible-general-storage-E2N2",
       "#postgresql-flexible-general-backstorage-E2N2",
       "#postgresql-flexible-memory-storage-E2N2",
-      "#postgresql-flexible-memory-backstorage-E2N2"
+      "#postgresql-flexible-memory-backstorage-E2N2",
+      "#postgresql-flexible-memory-storage-N3"
     ]
   },
   {
@@ -7548,9 +7551,12 @@
       "#postgresql-flexible-burstable-burstable",
       "#postgresql-flexible-burstable-storage",
       "#postgresql-flexible-burstable-backstorage",      
+      "#postgresql-flexible-burstable-storage-N3",
       "#postgresql-flexible-general-storage",
+      "#postgresql-flexible-general-storage-N3",
       "#postgresql-flexible-general-backstorage",
       "#postgresql-flexible-memory-storage",
+      "#postgresql-flexible-memory-storage-N3",
       "#postgresql-flexible-memory-backstorage",
       "#postgresql-flexible-general-ddsv5",
       "#postgresql-flexible-memory-edsv5",
@@ -7583,9 +7589,12 @@
       "#postgresql-flexible-burstable-burstable",
     "#postgresql-flexible-burstable-storage",
     "#postgresql-flexible-burstable-backstorage",
+    "#postgresql-flexible-burstable-storage-N3",
     "#postgresql-flexible-general-storage",
+    "#postgresql-flexible-general-storage-N3",
     "#postgresql-flexible-general-backstorage",
     "#postgresql-flexible-memory-storage",
+    "#postgresql-flexible-memory-storage-N3",
     "#postgresql-flexible-memory-backstorage",
     "#postgresql-flexible-general-ddsv5",
     "#postgresql-flexible-memory-edsv5",
@@ -7601,6 +7610,7 @@
     "tableIDs": [
       "#postgresql-flexible-burstable-burstable-E2",
       "#postgresql-flexible-burstable-burstable",
+      "#postgresql-flexible-burstable-storage-N3",
     "#postgresql-flexible-burstable-storage",
     "#postgresql-flexible-burstable-backstorage",
     "#postgresql-flexible-memory-edsv4",
@@ -7609,9 +7619,11 @@
     "#postgresql-flexible-general-ddsv5",
     "#postgresql-flexible-memory-edsv5", 
     "#postgresql-flexible-general-storage",
+    "#postgresql-flexible-general-storage-N3",
     "#postgresql-flexible-general-backstorage",
     "#postgresql-flexible-memory-esv3",
     "#postgresql-flexible-memory-storage",
+    "#postgresql-flexible-memory-storage-N3",
     "#postgresql-flexible-memory-backstorage",
     "#postgresql-flexible-general-ddsv5-east3",
     "#Azure_PostgreSQL_Database_Extended_Support_East3",
@@ -7636,9 +7648,12 @@
       "#postgresql-flexible-burstable-storage-E2N2",
       "#postgresql-flexible-burstable-backstorage-E2N2",
       "#postgresql-flexible-general-storage-E2N2",
+      "#postgresql-flexible-general-storage-N3",
       "#postgresql-flexible-general-backstorage-E2N2",
       "#postgresql-flexible-memory-storage-E2N2",
-      "#postgresql-flexible-memory-backstorage-E2N2"
+      "#postgresql-flexible-memory-storage-N3",
+      "#postgresql-flexible-memory-backstorage-E2N2",
+      "#postgresql-flexible-burstable-storage-N3"
     ]
   },
 
